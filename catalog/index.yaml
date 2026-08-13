@@ -6,9 +6,21 @@ assets:
   - path: assets/hwif-apb.yaml
     vlnv: aixsilicon:interface:apb:1.0.0
     maturity: qualified
+  - path: assets/hwif-hac-if.yaml
+    vlnv: aixsilicon:interface:hac_if:0.1.0
+    maturity: draft
   - path: assets/dv-common-types.yaml
     vlnv: aixsilicon:dv:common_types:1.0.0
     maturity: qualified
+  - path: assets/cbb-hac-adapters.yaml
+    vlnv: aixsilicon:cbb:hac_shell:0.1.0
+    maturity: draft
+  - path: assets/vip-hac-if.yaml
+    vlnv: aixsilicon:dv:hac_if_vip:1.0.0
+    maturity: draft
   - path: assets/ip-uart.yaml
     vlnv: aixsilicon:ip:uart:0.1.0
+    maturity: draft
+  - path: assets/ip-hac-aes.yaml
+    vlnv: aixsilicon:ip:hac_aes:0.1.0
     maturity: draft

@@ -1,0 +1,19 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: vip
+id: VIP-HAC-001
+vlnv: aixsilicon:dv:hac_if_vip:1.0.0
+semver: 1.0.0
+repository: aixsilicon_vip_repo
+revision: draft
+owner: dv-platform
+maturity: draft
+dependencies:
+  - aixsilicon:interface:hac_if:0.1.0
+  - aixsilicon:dv:common_types:1.0.0
+compatibility:
+  profiles: [hac_p0, hac_p1, hac_p2]
+  agents: [hac_ctrl_agent, hac_stream_agent, hac_mem_agent, hac_lmem_agent, hac_event_agent]
+license: Apache-2.0
+evidence:
+  - protocol/hac_if/docs/testplan.md
+  - protocol/hac_if/metadata/vip.yaml

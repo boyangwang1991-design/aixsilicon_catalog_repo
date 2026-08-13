@@ -1,0 +1,19 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: ip
+id: IP-HAC-AES-001
+vlnv: aixsilicon:ip:hac_aes:0.1.0
+semver: 0.1.0
+repository: aixsilicon_ip_repo
+revision: draft
+owner: ip-platform
+maturity: draft
+dependencies:
+  - aixsilicon:interface:hac_ctrl:0.1.0
+  - aixsilicon:interface:hac_event:0.1.0
+  - aixsilicon:cbb:hac_ap_ctrl_adapter:0.1.0
+compatibility:
+  profile: hac_p0
+license: Apache-2.0
+evidence:
+  - ips/aixsilicon/hac_aes/0.1.0/model/hac_if.yaml
+  - ips/aixsilicon/hac_aes/0.1.0/README.md

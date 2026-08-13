@@ -1,0 +1,21 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: hw_interface
+id: IFC-HAC-001
+vlnv: aixsilicon:interface:hac_if:0.1.0
+semver: 0.1.0
+repository: aixsilicon_hwif_repo
+revision: draft
+owner: hw-platform
+maturity: draft
+dependencies:
+  - aixsilicon:interface:common:1.0.0
+  - aixsilicon:interface:ready_valid:1.0.0
+  - aixsilicon:interface:event:1.0.0
+  - aixsilicon:interface:reset:1.0.0
+compatibility:
+  profiles: [hac_p0, hac_p1, hac_p2]
+  families: [hac_ctrl, hac_stream, hac_mem, hac_lmem, hac_event, hac_mgmt]
+license: Apache-2.0
+evidence:
+  - accelerator/hac_if/spec/hac_if_spec.md
+  - accelerator/hac_if/schema/hac_if.schema.json
