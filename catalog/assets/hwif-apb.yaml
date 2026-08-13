@@ -1,0 +1,17 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: hw_interface
+id: IFC-APB-001
+vlnv: aixsilicon:interface:apb:1.0.0
+semver: 1.0.0
+repository: aixsilicon_hwif_repo
+revision: v1.0.0
+owner: hw-platform
+maturity: qualified
+dependencies:
+  - aixsilicon:interface:common:1.0.0
+compatibility:
+  profiles: [apb4_base, apb_csr_v1]
+license: Apache-2.0
+evidence:
+  - release/release_manifest.yaml
+  - release/evidence/qualification.json

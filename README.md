@@ -29,3 +29,9 @@ catalog/
 ├── maturity/        # 成熟度
 └── evidence/        # 质量摘要与 Evidence 引用
 ```
+
+## 边界澄清（2026-08-13）
+
+- Catalog 只索引**已发布资产**（版本/VLNV/成熟度/兼容/证据），不保存开发分支，**不重复维护 Manifest 的仓库布局事实**；
+- 资产条目 Schema：[`schemas/catalog-asset.schema.json`](schemas/catalog-asset.schema.json)；成熟度统一映射见 workflow [`docs/maturity-model.md`](../../docs/maturity-model.md)；
+- 条目更新随各仓 release 由 workflow `aix release` 编排，不手工重复登记。

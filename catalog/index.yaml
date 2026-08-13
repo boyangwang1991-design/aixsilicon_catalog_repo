@@ -1,0 +1,14 @@
+# Unified Catalog 索引
+# 已发布资产的统一索引；条目文件在 catalog/assets/，Schema 在 schemas/catalog-asset.schema.json。
+schema_version: aixsilicon.catalog-index/v1
+
+assets:
+  - path: assets/hwif-apb.yaml
+    vlnv: aixsilicon:interface:apb:1.0.0
+    maturity: qualified
+  - path: assets/dv-common-types.yaml
+    vlnv: aixsilicon:dv:common_types:1.0.0
+    maturity: qualified
+  - path: assets/ip-uart.yaml
+    vlnv: aixsilicon:ip:uart:0.1.0
+    maturity: draft
