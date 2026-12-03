@@ -1,4 +1,4 @@
-# AIXSILICON VLNV Catalog (`aixsilicon_catelog_repo`)
+# AIXSILICON VLNV Catalog (`aixsilicon_catalog_repo`)
 
 AIXSILICON 去中心化多仓生态的**轻量级 VLNV 地址簿与解析工具**。
 
