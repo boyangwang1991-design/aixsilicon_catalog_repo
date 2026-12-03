@@ -14,7 +14,8 @@ repositories:
     ssh_url: git@github.com:boyangwang1991-design/aixsilicon_hwif_repo.git
     default_branch: main
     visibility: public
-    role: Interface semantic contracts and HDL multi-views
+    status: archived
+    role: "[Archived] Legacy interface semantic contracts and HDL multi-views"
     doc_entry: README.md
 
   - id: cbb
@@ -28,7 +29,7 @@ repositories:
     doc_entry: README.md
 
   - id: ip
-    prefixes: ["aixsilicon:ip:"]
+    prefixes: ["aixsilicon:ip:", "aixsilicon:verification:"]
     repo: aixsilicon_ip_repo
     url: https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git
     ssh_url: git@github.com:boyangwang1991-design/aixsilicon_ip_repo.git
@@ -44,7 +45,8 @@ repositories:
     ssh_url: git@github.com:boyangwang1991-design/aixsilicon_dv_common.git
     default_branch: main
     visibility: public
-    role: Protocol-agnostic verification common infrastructure
+    status: archived
+    role: "[Archived] Legacy protocol-agnostic verification common infrastructure"
     doc_entry: README.md
 
   - id: vip
@@ -100,6 +102,16 @@ repositories:
     doc_entry: README.md
     registry_entry: registry.yaml
 
+  - id: baize-rv32
+    prefixes: ["baize:", "aixsilicon:rv32:", "aixsilicon:baize:"]
+    repo: baize-rv32
+    url: https://github.com/boyangwang1991-design/baize-rv32.git
+    ssh_url: git@github.com:boyangwang1991-design/baize-rv32.git
+    default_branch: main
+    visibility: public
+    role: Baize RV32 CPU family design suite
+    doc_entry: README.md
+
   - id: tengshe-hac
     prefixes: ["aixsilicon:hac:", "aixsilicon:tengshe:"]
     repo: tengshe-hac
@@ -128,6 +140,137 @@ repositories:
     default_branch: main
     visibility: public
     role: Wenwang Edge NPU
+    doc_entry: README.md
+
+  - id: pulao-can
+    prefixes: ["aixsilicon:can:", "aixsilicon:pulao:"]
+    repo: pulao-can
+    url: https://github.com/boyangwang1991-design/pulao-can.git
+    ssh_url: git@github.com:boyangwang1991-design/pulao-can.git
+    default_branch: main
+    visibility: public
+    role: Pulao CAN / CAN-FD / CAN-XL Suite
+    doc_entry: README.md
+
+  - id: qianmo-bus
+    prefixes: ["aixsilicon:bus:", "aixsilicon:qianmo:"]
+    repo: qianmo-bus
+    url: https://github.com/boyangwang1991-design/qianmo-bus.git
+    ssh_url: git@github.com:boyangwang1991-design/qianmo-bus.git
+    default_branch: main
+    visibility: public
+    role: Reusable non-cache-coherent on-chip bus IP library (AXI/AXIS/AHB/APB & bridges)
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: jianmu-fabric
+    prefixes: ["aixsilicon:fabric:", "aixsilicon:jianmu:"]
+    repo: jianmu-fabric
+    url: https://github.com/boyangwang1991-design/jianmu-fabric.git
+    ssh_url: git@github.com:boyangwang1991-design/jianmu-fabric.git
+    default_branch: main
+    visibility: public
+    role: JIANMU Bus Fabric Suite
+    doc_entry: README.md
+
+  - id: shifang-noc
+    prefixes: ["aixsilicon:noc:", "aixsilicon:shifang:"]
+    repo: shifang-noc
+    url: https://github.com/boyangwang1991-design/shifang-noc.git
+    ssh_url: git@github.com:boyangwang1991-design/shifang-noc.git
+    default_branch: main
+    visibility: public
+    role: Shifang Network-on-Chip (NoC) Suite
+    doc_entry: README.md
+
+  - id: taotie-sram
+    prefixes: ["aixsilicon:sram:", "aixsilicon:taotie:"]
+    repo: taotie-sram
+    url: https://github.com/boyangwang1991-design/taotie-sram.git
+    ssh_url: git@github.com:boyangwang1991-design/taotie-sram.git
+    default_branch: main
+    visibility: public
+    role: Taotie SRAM Controller & Memory Suite
+    doc_entry: README.md
+
+  - id: zhulong-crg
+    prefixes: ["aixsilicon:crg:", "aixsilicon:zhulong:"]
+    repo: zhulong-crg
+    url: https://github.com/boyangwang1991-design/zhulong-crg.git
+    ssh_url: git@github.com:boyangwang1991-design/zhulong-crg.git
+    default_branch: main
+    visibility: public
+    role: Zhulong Clock & Reset Generation (CRG) Suite
+    doc_entry: README.md
+
+  - id: zhuque-power
+    prefixes: ["aixsilicon:power:", "aixsilicon:zhuque:"]
+    repo: zhuque-power
+    url: https://github.com/boyangwang1991-design/zhuque-power.git
+    ssh_url: git@github.com:boyangwang1991-design/zhuque-power.git
+    default_branch: main
+    visibility: public
+    role: Zhuque Power Management Suite
+    doc_entry: README.md
+
+  - id: qinglong-epad
+    prefixes: ["aixsilicon:epad:", "aixsilicon:qinglong:"]
+    repo: qinglong-epad
+    url: https://github.com/boyangwang1991-design/qinglong-epad.git
+    ssh_url: git@github.com:boyangwang1991-design/qinglong-epad.git
+    default_branch: main
+    visibility: public
+    role: Qinglong EPAD / Pad Control Suite
+    doc_entry: README.md
+
+  - id: tianshu-tsn
+    prefixes: ["aixsilicon:tsn:", "aixsilicon:tianshu:"]
+    repo: tianshu-tsn
+    url: https://github.com/boyangwang1991-design/tianshu-tsn.git
+    ssh_url: git@github.com:boyangwang1991-design/tianshu-tsn.git
+    default_branch: main
+    visibility: public
+    role: TianShu Ethernet MAC & TSN Endpoint Suite
+    doc_entry: README.md
+
+  - id: qingniao-plc
+    prefixes: ["aixsilicon:plc:", "aixsilicon:qingniao:"]
+    repo: qingniao-plc
+    url: https://github.com/boyangwang1991-design/qingniao-plc.git
+    ssh_url: git@github.com:boyangwang1991-design/qingniao-plc.git
+    default_branch: main
+    visibility: public
+    role: Qingniao G3-PLC Subsystem Suite
+    doc_entry: README.md
+
+  - id: kuiniu-afci
+    prefixes: ["aixsilicon:afci:", "aixsilicon:kuiniu:"]
+    repo: kuiniu-afci
+    url: https://github.com/boyangwang1991-design/kuiniu-afci.git
+    ssh_url: git@github.com:boyangwang1991-design/kuiniu-afci.git
+    default_branch: main
+    visibility: public
+    role: Kuiniu AFCI Algorithm & Hardware Suite
+    doc_entry: README.md
+
+  - id: lizhu-gsplat
+    prefixes: ["aixsilicon:gsplat:", "aixsilicon:lizhu:"]
+    repo: lizhu-gsplat
+    url: https://github.com/boyangwang1991-design/lizhu-gsplat.git
+    ssh_url: git@github.com:boyangwang1991-design/lizhu-gsplat.git
+    default_branch: main
+    visibility: public
+    role: Lizhu 3D Gaussian Splatting Accelerator Suite
+    doc_entry: README.md
+
+  - id: xuanniao-wlan
+    prefixes: ["aixsilicon:wlan:", "aixsilicon:xuanniao:"]
+    repo: xuanniao-wlan
+    url: https://github.com/boyangwang1991-design/xuanniao-wlan.git
+    ssh_url: git@github.com:boyangwang1991-design/xuanniao-wlan.git
+    default_branch: main
+    visibility: public
+    role: Xuanniao WLAN Protocol & Baseband Suite
     doc_entry: README.md
 
   - id: esl
