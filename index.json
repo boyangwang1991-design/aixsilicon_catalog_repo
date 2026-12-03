@@ -1,0 +1,161 @@
+{
+  "schema_version": "aix.catalog-index/v1",
+  "generated_at": "2026-12-03T08:52:21Z",
+  "repositories": [
+    {
+      "id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "cbb",
+      "repo": "aixsilicon_cbb_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_cbb_repo.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "ip",
+      "repo": "aixsilicon_ip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "visibility": "public",
+      "local_found": true,
+      "commit": "9867378245d32b55108bea73580215a951b0eae9",
+      "branch": "main",
+      "dirty": false,
+      "cores_count": 3
+    },
+    {
+      "id": "soc-integration",
+      "repo": "aixsilicon_soc_integration",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_soc_integration.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "xuanwu-crypto",
+      "repo": "xuanwu-crypto",
+      "url": "https://github.com/boyangwang1991-design/xuanwu-crypto.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "xiezhi-pqc",
+      "repo": "xiezhi-pqc",
+      "url": "https://github.com/boyangwang1991-design/xiezhi-pqc.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "baihu-irq",
+      "repo": "baihu-irq",
+      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "tengshe-hac",
+      "repo": "tengshe-hac",
+      "url": "https://github.com/boyangwang1991-design/tengshe-hac.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "sumi-compress",
+      "repo": "sumi-compress",
+      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    },
+    {
+      "id": "wenwang-edgenpu",
+      "repo": "wenwang-edgenpu",
+      "url": "https://github.com/boyangwang1991-design/wenwang-edgenpu.git",
+      "visibility": "public",
+      "local_found": false,
+      "cores_count": 0
+    }
+  ],
+  "cores": [
+    {
+      "vlnv": "aixsilicon:vip:apb:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/apb/aixsilicon_vip_apb_1.0.0.core",
+      "doc_entry": "vip/amba/apb/README.md",
+      "description": "AIXSILICON apb VIP（APB3/APB4/APB5，Requester/Completer/Passive， Checker+SVA-first，Coverage，RAL）。",
+      "depends": [],
+      "targets": [
+        "default",
+        "lint",
+        "regression",
+        "smoke"
+      ],
+      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+    },
+    {
+      "vlnv": "aixsilicon:vip:axi4:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/aixsilicon_vip_axi4_1.0.0.core",
+      "doc_entry": "vip/amba/axi4/README.md",
+      "description": "AIXSILICON axi4 VIP。",
+      "depends": [],
+      "targets": [
+        "default",
+        "lint",
+        "regression",
+        "smoke"
+      ],
+      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+    },
+    {
+      "vlnv": "aixsilicon:vip:axi4_stream:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4_stream/aixsilicon_vip_axi4_stream_1.0.0.core",
+      "doc_entry": "vip/amba/axi4_stream/README.md",
+      "description": "",
+      "depends": [],
+      "targets": [
+        "checker_only",
+        "default",
+        "example",
+        "lint",
+        "regression",
+        "smoke",
+        "unit_sim"
+      ],
+      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+# AIXSILICON Central VLNV Catalog — Repository Registry
+# 唯一人工维护的地址簿：仅在新建/迁移仓库时更新。
+# 详细 VLNV 列表由 scripts/build_index.py 扫描各仓 .core 自动生成到 index.json。
+
+schema_version: aix.catalog/v1
+vendor: aixsilicon
+github_org: boyangwang1991-design
+
+repositories:
+  - id: hwif
+    prefixes: ["aixsilicon:hwif:"]
+    repo: aixsilicon_hwif_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_hwif_repo.git
+    default_branch: main
+    visibility: public
+    role: Interface semantic contracts and HDL multi-views
+    doc_entry: README.md
+
+  - id: cbb
+    prefixes: ["aixsilicon:cbb:"]
+    repo: aixsilicon_cbb_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_cbb_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_cbb_repo.git
+    default_branch: main
+    visibility: public
+    role: Parameterizable common building blocks (RTL/PPA)
+    doc_entry: README.md
+
+  - id: ip
+    prefixes: ["aixsilicon:ip:"]
+    repo: aixsilicon_ip_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_ip_repo.git
+    default_branch: main
+    visibility: public
+    role: Standalone reusable hardware IPs
+    doc_entry: README.md
+
+  - id: dv-common
+    prefixes: ["aixsilicon:dv:", "aixsilicon:dv_common:"]
+    repo: aixsilicon_dv_common
+    url: https://github.com/boyangwang1991-design/aixsilicon_dv_common.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_dv_common.git
+    default_branch: main
+    visibility: public
+    role: Protocol-agnostic verification common infrastructure
+    doc_entry: README.md
+
+  - id: vip
+    prefixes: ["aixsilicon:vip:"]
+    repo: aixsilicon_vip_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_vip_repo.git
+    default_branch: main
+    visibility: public
+    role: Protocol and system verification IP (UVM/SV)
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: soc-integration
+    prefixes: ["aixsilicon:soc:"]
+    repo: aixsilicon_soc_integration
+    url: https://github.com/boyangwang1991-design/aixsilicon_soc_integration.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_soc_integration.git
+    default_branch: main
+    visibility: public
+    role: Generic SoC integration schemas, templates, and rules
+    doc_entry: README.md
+
+  - id: xuanwu-crypto
+    prefixes: ["aixsilicon:crypto:", "aixsilicon:xuanwu:"]
+    repo: xuanwu-crypto
+    url: https://github.com/boyangwang1991-design/xuanwu-crypto.git
+    ssh_url: git@github.com:boyangwang1991-design/xuanwu-crypto.git
+    default_branch: main
+    visibility: public
+    role: Crypto Suite (RTL / Oracle / ESL)
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: xiezhi-pqc
+    prefixes: ["aixsilicon:pqc:", "aixsilicon:xiezhi:"]
+    repo: xiezhi-pqc
+    url: https://github.com/boyangwang1991-design/xiezhi-pqc.git
+    ssh_url: git@github.com:boyangwang1991-design/xiezhi-pqc.git
+    default_branch: main
+    visibility: public
+    role: Post-Quantum Cryptography Suite
+    doc_entry: README.md
+
+  - id: baihu-irq
+    prefixes: ["aixsilicon:irq:", "aixsilicon:baihu:"]
+    repo: baihu-irq
+    url: https://github.com/boyangwang1991-design/baihu-irq.git
+    ssh_url: git@github.com:boyangwang1991-design/baihu-irq.git
+    default_branch: main
+    visibility: public
+    role: Interrupt Suite (CLINT/PLIC/AIA/GIC/ITS)
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: tengshe-hac
+    prefixes: ["aixsilicon:hac:", "aixsilicon:tengshe:"]
+    repo: tengshe-hac
+    url: https://github.com/boyangwang1991-design/tengshe-hac.git
+    ssh_url: git@github.com:boyangwang1991-design/tengshe-hac.git
+    default_branch: main
+    visibility: public
+    role: Hardware Accelerator Suite (HAC)
+    doc_entry: README.md
+
+  - id: sumi-compress
+    prefixes: ["aixsilicon:compress:", "aixsilicon:sumi:"]
+    repo: sumi-compress
+    url: https://github.com/boyangwang1991-design/sumi-compress.git
+    ssh_url: git@github.com:boyangwang1991-design/sumi-compress.git
+    default_branch: main
+    visibility: public
+    role: Compression Accelerator Suite
+    doc_entry: README.md
+
+  - id: wenwang-edgenpu
+    prefixes: ["aixsilicon:npu:", "aixsilicon:wenwang:"]
+    repo: wenwang-edgenpu
+    url: https://github.com/boyangwang1991-design/wenwang-edgenpu.git
+    ssh_url: git@github.com:boyangwang1991-design/wenwang-edgenpu.git
+    default_branch: main
+    visibility: public
+    role: Wenwang Edge NPU
+    doc_entry: README.md
+
+  - id: esl
+    prefixes: ["aixsilicon:esl:"]
+    repo: aixsilicon_esl_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_esl_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_esl_repo.git
+    default_branch: main
+    visibility: private
+    role: ESL modeling methodology and models
+    doc_entry: README.md
+
+  - id: skills
+    prefixes: ["aixsilicon:skill:"]
+    repo: aixsilicon_skill_repo
+    url: https://github.com/boyangwang1991-design/aixsilicon_skill_repo.git
+    ssh_url: git@github.com:boyangwang1991-design/aixsilicon_skill_repo.git
+    default_branch: main
+    visibility: private
+    role: AI engineering skill suites
+    doc_entry: README.md

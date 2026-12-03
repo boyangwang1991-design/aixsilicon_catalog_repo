@@ -1,0 +1,89 @@
+# AIXSILICON Standard FuseSoC Library Configuration Template
+# 用法：
+#   1) 纯远程开源用户：复制所需段落到项目的 fusesoc.conf，运行 `fusesoc library update`
+#   2) 本地平级目录联调：用 `python scripts/resolve_vlnv.py --emit-fusesoc-conf fusesoc.conf ...`
+#      自动生成优先指向本地平级目录（sync-type = local）的配置。
+
+[library.aixsilicon-hwif]
+location = fusesoc_libraries/aixsilicon_hwif_repo
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.aixsilicon-cbb]
+location = fusesoc_libraries/aixsilicon_cbb_repo
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_cbb_repo.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.aixsilicon-ip]
+location = fusesoc_libraries/aixsilicon_ip_repo
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.aixsilicon-dv-common]
+location = fusesoc_libraries/aixsilicon_dv_common
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_dv_common.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.aixsilicon-vip]
+location = fusesoc_libraries/aixsilicon_vip_repo
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.aixsilicon-soc-integration]
+location = fusesoc_libraries/aixsilicon_soc_integration
+sync-uri = https://github.com/boyangwang1991-design/aixsilicon_soc_integration.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.xuanwu-crypto]
+location = fusesoc_libraries/xuanwu-crypto
+sync-uri = https://github.com/boyangwang1991-design/xuanwu-crypto.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.xiezhi-pqc]
+location = fusesoc_libraries/xiezhi-pqc
+sync-uri = https://github.com/boyangwang1991-design/xiezhi-pqc.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.baihu-irq]
+location = fusesoc_libraries/baihu-irq
+sync-uri = https://github.com/boyangwang1991-design/baihu-irq.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.tengshe-hac]
+location = fusesoc_libraries/tengshe-hac
+sync-uri = https://github.com/boyangwang1991-design/tengshe-hac.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.sumi-compress]
+location = fusesoc_libraries/sumi-compress
+sync-uri = https://github.com/boyangwang1991-design/sumi-compress.git
+sync-type = git
+sync-branch = main
+auto-sync = false
+
+[library.wenwang-edgenpu]
+location = fusesoc_libraries/wenwang-edgenpu
+sync-uri = https://github.com/boyangwang1991-design/wenwang-edgenpu.git
+sync-type = git
+sync-branch = main
+auto-sync = false
