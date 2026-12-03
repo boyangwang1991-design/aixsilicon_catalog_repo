@@ -1,14 +1,31 @@
-# AIXSILICON VLNV Catalog (`aixsilicon_catalog_repo`)
+# AIXSILICON Catalog Repo (`aixsilicon_catalog_repo`)
 
-AIXSILICON 去中心化多仓生态的**轻量级 VLNV 地址簿与解析工具**。
+AIXSILICON 生态的**统一资产目录（Unified Catalog）与去中心化 VLNV 地址簿/解析工具**。
 
-本仓**不是**集中式工作区控制面，不管理各项目的 `.venv`、不强制 `repos/` 嵌套目录、不包装 Git 操作；每个硬件/IP/VIP/CBB 项目均为完全独立的 GitHub 仓库。本仓只做三件事：
-
-1. **维护仓库级地址簿**（[`repos.yaml`](repos.yaml)）：映射 `aixsilicon:<lib>:*` VLNV 前缀到对应 GitHub URL 与文档入口；
-2. **自动扫描生成 VLNV 索引**（[`scripts/build_index.py`](scripts/build_index.py) → `index.json`）：扫描本地平级仓库中的 CAPI=2 `.core` 文件，避免手工双维护；
-3. **提供零依赖 VLNV 解析器**（[`scripts/resolve_vlnv.py`](scripts/resolve_vlnv.py)）：供开发者与 AI Skill 按 VLNV 优先定位本地平级仓（默认**只读**），缺失时回退到 GitHub URL，并可一键生成局部 `fusesoc.conf` 与轻锁 `deps.lock.yaml`。
+本仓同时承载两项核心职责：
+1. **已发布资产索引（`catalog/` & `schemas/`）**：记录已发布可复用资产（IP / CBB / VIP / HWIF / DV Common 等）的 VLNV、版本、成熟度、兼容性与 Evidence 引用（Schema 见 [`schemas/catalog-asset.schema.json`](schemas/catalog-asset.schema.json)）。
+2. **去中心化多仓 VLNV 地址簿与零依赖解析器（`repos.yaml` / `index.json` / `scripts/`）**：
+   - [`repos.yaml`](repos.yaml)：映射 `aixsilicon:<lib>:*` VLNV 前缀到对应 GitHub URL 与文档入口；
+   - [`scripts/build_index.py`](scripts/build_index.py) → [`index.json`](index.json)：扫描本地平级仓库中的 CAPI=2 `.core` 文件，避免手工双维护；
+   - [`scripts/resolve_vlnv.py`](scripts/resolve_vlnv.py)：供开发者与 AI Skill 按 VLNV 优先定位本地平级仓（默认**只读**），缺失时回退到 GitHub URL，并可一键生成局部 `fusesoc.conf` 与轻锁 `deps.lock.yaml`。
 
 > 所有脚本均使用 **Python 3.11+ 标准库**，无需安装任何第三方依赖。
+
+---
+
+## 目录结构
+
+```text
+aixsilicon_catalog_repo/
+├── catalog/                 # 已发布资产索引、兼容矩阵与成熟度条目
+│   ├── assets/              # 按资产条目维护的 YAML
+│   └── index.yaml           # 发布资产总索引
+├── schemas/                 # 资产条目 JSON Schema
+├── repos.yaml               # 去中心化多仓 VLNV 地址簿
+├── index.json               # 自动扫描生成的 .core VLNV 索引
+├── fusesoc.conf.template    # 纯开源用户 FuseSoC 模板
+└── scripts/                 # 零依赖标准库解析/索引脚本
+```
 
 ---
 
@@ -57,3 +74,4 @@ python scripts/build_index.py --repos-root .. --output index.json
 1. **外部 VLNV 仓默认只读**：通过 `resolve_vlnv.py` 定位到的隔壁仓（如 `../aixsilicon_vip_repo`）仅作参考与仿真依赖，禁止在开发当前 IP 时顺手修改上游仓。
 2. **局部配置不入库**：生成的 `fusesoc.local.conf` 包含本机路径，应加入 `.gitignore`。
 3. **验证收尾记 SHA**：在 IP/CBB 验证通过或发布时，通过 `--emit-lock` 固化所引用的上游 VLNV 仓库 commit SHA。
+4. **公共索引不泄露私有仓**：刷新公共 `index.json` 时默认跳过 `visibility: private` 仓库。

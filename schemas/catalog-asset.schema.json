@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aixsilicon.catalog-asset/v1",
+  "title": "AIXSILICON Unified Catalog Asset Entry",
+  "description": "单个已发布资产的索引条目。Catalog 只记录发布资产（版本/VLNV/成熟度/兼容），不记录开发分支。",
+  "type": "object",
+  "required": [
+    "schema_version", "asset_type", "id", "vlnv",
+    "repository", "revision", "owner", "maturity"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "aixsilicon.catalog-asset/v1" },
+    "asset_type": {
+      "type": "string",
+      "enum": [
+        "ip", "cbb", "vip", "hw_interface", "dv_common",
+        "techlib", "model", "tool", "workflow", "reference_soc"
+      ]
+    },
+    "id": { "type": "string" },
+    "vlnv": {
+      "type": "string",
+      "description": "FuseSoC VLNV，必须使用统一 aixsilicon vendor 前缀（ADR-0003）",
+      "pattern": "^aixsilicon:"
+    },
+    "semver": { "type": "string" },
+    "repository": { "type": "string" },
+    "revision": { "type": "string", "description": "Release Tag 或 Commit SHA" },
+    "owner": { "type": "string" },
+    "maturity": {
+      "type": "string",
+      "enum": ["draft", "qualified", "proven", "deprecated"]
+    },
+    "dependencies": { "type": "array", "items": { "type": "string" } },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string" },
+          { "type": "array", "items": { "type": "string" } }
+        ]
+      }
+    },
+    "license": { "type": "string" },
+    "evidence": { "type": "array", "items": { "type": "string" } }
+  }
+}

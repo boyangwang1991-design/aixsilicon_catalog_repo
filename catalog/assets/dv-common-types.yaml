@@ -1,0 +1,15 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: dv_common
+id: DV-COMMON-TYPES-001
+vlnv: aixsilicon:dv:common_types:1.0.0
+semver: 1.0.0
+repository: aixsilicon_dv_common
+revision: v1.0.0
+owner: dv-platform
+maturity: qualified
+dependencies: []
+compatibility:
+  uvm_profiles: [uvm12_legacy, uvm1800_2]
+license: Apache-2.0
+evidence:
+  - release/release_manifest.yaml

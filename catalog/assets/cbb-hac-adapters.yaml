@@ -1,0 +1,25 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: cbb
+id: CBB-HAC-001
+vlnv: aixsilicon:cbb:hac_shell:0.1.0
+semver: 0.1.0
+repository: aixsilicon_cbb_repo
+revision: draft
+owner: hw-platform
+maturity: draft
+dependencies:
+  - aixsilicon:interface:hac_if:0.1.0
+  - aixsilicon:interface:hac_ctrl:0.1.0
+  - aixsilicon:interface:hac_mem:0.1.0
+  - aixsilicon:interface:hac_stream:0.1.0
+  - aixsilicon:interface:hac_event:0.1.0
+  - aixsilicon:interface:hac_mgmt:0.1.0
+compatibility:
+  adapters: [hac_ap_ctrl_adapter, hac_axi_adapter, hac_stream_adapter, hac_lmem_adapter]
+license: internal
+evidence:
+  - templates/hac_shell_template/README.md
+  - components/hac_if/hac_ap_ctrl_adapter/README.md
+  - components/hac_if/hac_axi_adapter/README.md
+  - components/hac_if/hac_stream_adapter/README.md
+  - components/hac_if/hac_lmem_adapter/README.md

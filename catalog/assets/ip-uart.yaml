@@ -1,0 +1,16 @@
+schema_version: aixsilicon.catalog-asset/v1
+asset_type: ip
+id: IP-UART-001
+vlnv: aixsilicon:ip:uart:0.1.0
+semver: 0.1.0
+repository: aixsilicon_ip_repo
+revision: uart-v0.1.0
+owner: ip-platform
+maturity: draft
+dependencies:
+  - aixsilicon:interface:apb:1.0.0
+compatibility:
+  interfaces: [aixsilicon:interface:apb:1.0.0]
+license: Apache-2.0
+evidence:
+  - registry.yaml
