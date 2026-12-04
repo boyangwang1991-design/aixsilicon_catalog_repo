@@ -1,6 +1,6 @@
 {
   "schema_version": "aix.catalog-index/v1",
-  "generated_at": "2026-12-03T12:42:10Z",
+  "generated_at": "2026-12-04T00:58:01Z",
   "repositories": [
     {
       "id": "hwif",
@@ -27,10 +27,10 @@
       "url": "https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596",
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b",
       "branch": "main",
       "dirty": false,
-      "cores_count": 13
+      "cores_count": 12
     },
     {
       "id": "dv-common",
@@ -200,10 +200,10 @@
       "url": "https://github.com/boyangwang1991-design/zhulong-crg.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "8eec31f46c4f339d24afc350455a064138d4ad01",
+      "commit": "23868733cbc14073ad5658cc6cae90ea60cd51aa",
       "branch": "main",
       "dirty": false,
-      "cores_count": 0
+      "cores_count": 1
     },
     {
       "id": "zhuque-power",
@@ -211,7 +211,7 @@
       "url": "https://github.com/boyangwang1991-design/zhuque-power.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "3f5666a798a8acb978559b9873cd10c686f83c49",
+      "commit": "48b8a0781480219c14f03ffcf54695d6e03e886c",
       "branch": "main",
       "dirty": false,
       "cores_count": 0
@@ -222,7 +222,7 @@
       "url": "https://github.com/boyangwang1991-design/qinglong-epad.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "ea90722a99926d919f80cd5497c017a66fe25503",
+      "commit": "ce9b8197c3d186cf0d35e4d1c5e92cc9ebb433f3",
       "branch": "main",
       "dirty": false,
       "cores_count": 0
@@ -970,7 +970,7 @@
         "elaboration",
         "lint"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:doorbell_controller:0.1.0",
@@ -999,7 +999,7 @@
         "ut_power",
         "uvm"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:gpio:0.1.0",
@@ -1034,7 +1034,7 @@
         "ut_gpio_security",
         "uvm"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:hardware_semaphore:0.1.0",
@@ -1059,7 +1059,7 @@
         "ut",
         "ut_csr"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:jtag_tap:0.1.0",
@@ -1091,7 +1091,7 @@
         "ut_jtag_tap",
         "ut_jtag_tap_if_wrapper"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:mailbox:0.1.0",
@@ -1122,32 +1122,7 @@
         "ut_mailbox_retention",
         "uvm"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
-    },
-    {
-      "vlnv": "aixsilicon:ip:pll_fast_write_ctrl:0.2.0",
-      "repo_id": "ip",
-      "repo": "aixsilicon_ip_repo",
-      "url": "https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git",
-      "core_path": "ips/system/pll_fast_write_ctrl/aixsilicon_ip_pll_fast_write_ctrl.core",
-      "doc_entry": "ips/system/pll_fast_write_ctrl/README.md",
-      "description": "Dual PLL fixed 10+4 APB write controller",
-      "depends": [],
-      "targets": [
-        "default",
-        "e1_csr",
-        "e1_engine",
-        "e1_lookup",
-        "elab",
-        "lint",
-        "synth",
-        "unit_csr",
-        "unit_engine",
-        "unit_lookup",
-        "ut",
-        "uvmsim"
-      ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:seq_ctrl:1.0.0",
@@ -1172,7 +1147,7 @@
         "ut_seq_ctrl_engine",
         "uvmsim"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:spi2apb_bridge:0.1.0",
@@ -1204,7 +1179,7 @@
         "ut_spi2apb_spi",
         "ut_spi2apb_spi_phy"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:spi_master:1.0.0",
@@ -1225,7 +1200,7 @@
         "smoke",
         "synth"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:udma:1.0.0",
@@ -1339,7 +1314,7 @@
         "uvm_ppa400",
         "uvm_smoke"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:ip:watchdog:1.0.0",
@@ -1367,7 +1342,7 @@
         "ut_channel",
         "ut_top"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:verification:udma_ral:1.0.0",
@@ -1385,7 +1360,7 @@
       "targets": [
         "uvm_ral"
       ],
-      "commit": "c5c274921fbc14491f59bcdb7f98b08bdd6c0596"
+      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
     },
     {
       "vlnv": "aixsilicon:vip:apb:1.0.0",
@@ -3530,6 +3505,31 @@
         "uvm"
       ],
       "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+    },
+    {
+      "vlnv": "aixsilicon:ip:pll_fast_write_ctrl:0.2.0",
+      "repo_id": "zhulong-crg",
+      "repo": "zhulong-crg",
+      "url": "https://github.com/boyangwang1991-design/zhulong-crg.git",
+      "core_path": "ips/pll_fast_write_ctrl/aixsilicon_ip_pll_fast_write_ctrl.core",
+      "doc_entry": "ips/pll_fast_write_ctrl/README.md",
+      "description": "Dual PLL fixed 10+4 APB write controller",
+      "depends": [],
+      "targets": [
+        "default",
+        "e1_csr",
+        "e1_engine",
+        "e1_lookup",
+        "elab",
+        "lint",
+        "synth",
+        "unit_csr",
+        "unit_engine",
+        "unit_lookup",
+        "ut",
+        "uvmsim"
+      ],
+      "commit": "23868733cbc14073ad5658cc6cae90ea60cd51aa"
     }
   ]
 }
