@@ -75,3 +75,12 @@ python scripts/build_index.py --repos-root .. --output index.json
 2. **局部配置不入库**：生成的 `fusesoc.local.conf` 包含本机路径，应加入 `.gitignore`。
 3. **验证收尾记 SHA**：在 IP/CBB 验证通过或发布时，通过 `--emit-lock` 固化所引用的上游 VLNV 仓库 commit SHA。
 4. **公共索引不泄露私有仓**：刷新公共 `index.json` 时默认跳过 `visibility: private` 仓库。
+
+
+## 阡陌重建期间的发现边界（2026-12-06）
+
+qianmo-bus当前main已提交并上传重新研发文档（05fe287），没有可解析的.core。当前index.json已撤下其13条旧core记录，qianmo-bus仓库记录保留且cores_count为0；本次定向刷新没有改动其他仓库的索引条目。
+
+旧索引保存在[历史快照](catalog/history/qianmo-bus-before-rebuild.json)，各条保留原索引commit；它与后来冻结的legacy-before-rebuild-20261205参考tag分别标识，不混同版本。历史快照不加入catalog/index.yaml或默认core发现，不能用于宣称当前工作树可构建。旧tag已于2026-12-06推送至GitHub，可通过[归档基线](https://github.com/boyangwang1991-design/qianmo-bus/tree/legacy-before-rebuild-20261205)访问。
+
+阡陌新规划的target_vlnv不是已发布资产，不为补齐索引制造空core。后续实际core及交付证据形成后再按正常扫描流程加入当前发现入口。
