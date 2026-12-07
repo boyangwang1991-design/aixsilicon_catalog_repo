@@ -84,6 +84,21 @@ def _attach_published_asset(
     return result
 
 
+def _git_subpath_dirty(repo_dir: Path, rel_subpath: str) -> bool | None:
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(repo_dir), "status", "--porcelain", "--", rel_subpath],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if proc.returncode != 0:
+            return None
+        return bool(proc.stdout.strip())
+    except OSError:
+        return None
+
+
 def _build_local_result(
     query: str,
     chosen: dict[str, Any],
@@ -97,6 +112,8 @@ def _build_local_result(
 ) -> dict[str, Any]:
     state = git_repo_state(local_dir)
     core_abs = local_dir / chosen["core_path"]
+    asset_rel_dir = Path(chosen["core_path"]).parent.as_posix()
+    asset_dirty = _git_subpath_dirty(local_dir, asset_rel_dir) if state["commit"] else None
     doc_rel = chosen.get("doc_entry") or entry.get("doc_entry", "README.md")
     doc_abs = local_dir / doc_rel
     result: dict[str, Any] = {
@@ -118,6 +135,8 @@ def _build_local_result(
         "commit": state["commit"],
         "branch": state["branch"],
         "dirty": state["dirty"],
+        "repo_dirty": state["dirty"],
+        "asset_path_dirty": asset_dirty,
         "access": "read-only",
     }
     if stale_index_hint:
@@ -489,6 +508,10 @@ def emit_lockfile(results: list[dict[str, Any]], out_path: Path) -> None:
             lines.append(f"    commit: {item['commit']}")
         if item.get("dirty") is not None:
             lines.append(f"    dirty: {'true' if item['dirty'] else 'false'}")
+        if item.get("repo_dirty") is not None:
+            lines.append(f"    repo_dirty: {'true' if item['repo_dirty'] else 'false'}")
+        if item.get("asset_path_dirty") is not None:
+            lines.append(f"    asset_path_dirty: {'true' if item['asset_path_dirty'] else 'false'}")
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
