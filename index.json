@@ -159,7 +159,7 @@
       "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810",
       "branch": "main",
       "dirty": false,
-      "cores_count": 13
+      "cores_count": 14
     },
     {
       "id": "jianmu-fabric",
@@ -3530,6 +3530,22 @@
         "uvmsim"
       ],
       "commit": "23868733cbc14073ad5658cc6cae90ea60cd51aa"
+    },
+    {
+      "vlnv": "aixsilicon:ip:apb_cdc_bridge:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/cdc/apb_cdc_bridge/apb_cdc_bridge.core",
+      "doc_entry": "ips/cdc/apb_cdc_bridge/README.md",
+      "description": "",
+      "depends": [
+        "aixsilicon:cbb:reset_synchronizer:0.1.0",
+        "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [],
+      "commit": "ffa55b3b023538faf200a966000652013fc715fe"
     }
   ]
 }
