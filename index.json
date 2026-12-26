@@ -1,14 +1,17 @@
 {
   "schema_version": "aix.catalog-index/v1",
-  "generated_at": "2026-12-04T00:58:01Z",
+  "generated_at": "2026-12-26T02:21:09Z",
   "repositories": [
     {
       "id": "hwif",
       "repo": "aixsilicon_hwif_repo",
       "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
       "visibility": "public",
-      "local_found": false,
-      "cores_count": 0
+      "local_found": true,
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3",
+      "branch": "main",
+      "dirty": false,
+      "cores_count": 70
     },
     {
       "id": "cbb",
@@ -16,7 +19,7 @@
       "url": "https://github.com/boyangwang1991-design/aixsilicon_cbb_repo.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f",
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203",
       "branch": "main",
       "dirty": false,
       "cores_count": 44
@@ -27,9 +30,9 @@
       "url": "https://github.com/boyangwang1991-design/aixsilicon_ip_repo.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b",
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d",
       "branch": "main",
-      "dirty": false,
+      "dirty": true,
       "cores_count": 12
     },
     {
@@ -37,8 +40,11 @@
       "repo": "aixsilicon_dv_common",
       "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
       "visibility": "public",
-      "local_found": false,
-      "cores_count": 0
+      "local_found": true,
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679",
+      "branch": "main",
+      "dirty": false,
+      "cores_count": 8
     },
     {
       "id": "vip",
@@ -46,10 +52,10 @@
       "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "9867378245d32b55108bea73580215a951b0eae9",
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d",
       "branch": "main",
       "dirty": false,
-      "cores_count": 3
+      "cores_count": 19
     },
     {
       "id": "soc-integration",
@@ -68,7 +74,7 @@
       "url": "https://github.com/boyangwang1991-design/xuanwu-crypto.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499",
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5",
       "branch": "main",
       "dirty": false,
       "cores_count": 6
@@ -79,7 +85,7 @@
       "url": "https://github.com/boyangwang1991-design/xiezhi-pqc.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "e2b26aef128343af3422bb1b2a2b66f5d72aa683",
+      "commit": "a54684eb81c9f7750341a75c483e65d505846c64",
       "branch": "main",
       "dirty": false,
       "cores_count": 1
@@ -90,10 +96,10 @@
       "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0",
+      "commit": "6221a7c8058e5719b72bfe0898c5291c61e634b6",
       "branch": "main",
       "dirty": false,
-      "cores_count": 5
+      "cores_count": 0
     },
     {
       "id": "baize-rv32",
@@ -123,10 +129,10 @@
       "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff",
+      "commit": "98e625da0c863e64009e30330f776aafb2a189ce",
       "branch": "main",
       "dirty": false,
-      "cores_count": 51
+      "cores_count": 1
     },
     {
       "id": "wenwang-edgenpu",
@@ -134,7 +140,7 @@
       "url": "https://github.com/boyangwang1991-design/wenwang-edgenpu.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "ec8317c79071099f6f0874fc9ab89611cd1054db",
+      "commit": "ce087ad8530cc57edc91a255ca8907511b94980e",
       "branch": "main",
       "dirty": false,
       "cores_count": 0
@@ -156,10 +162,10 @@
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810",
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3",
       "branch": "main",
       "dirty": false,
-      "cores_count": 14
+      "cores_count": 27
     },
     {
       "id": "jianmu-fabric",
@@ -232,10 +238,7 @@
       "repo": "tianshu-tsn",
       "url": "https://github.com/boyangwang1991-design/tianshu-tsn.git",
       "visibility": "public",
-      "local_found": true,
-      "commit": "d643ea4471055df9becaed95ab0bbb58acb779c2",
-      "branch": "main",
-      "dirty": false,
+      "local_found": false,
       "cores_count": 0
     },
     {
@@ -244,7 +247,7 @@
       "url": "https://github.com/boyangwang1991-design/qingniao-plc.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "0d9c8b06b8b9d868fecc865436f748bd89dda745",
+      "commit": "56903e476d6b4a5ab286c64b9e98f3f061e7ca7d",
       "branch": "main",
       "dirty": false,
       "cores_count": 0
@@ -254,10 +257,7 @@
       "repo": "kuiniu-afci",
       "url": "https://github.com/boyangwang1991-design/kuiniu-afci.git",
       "visibility": "public",
-      "local_found": true,
-      "commit": "685d25f1116f428f62e1962274989d3c1a7e27be",
-      "branch": "main",
-      "dirty": false,
+      "local_found": false,
       "cores_count": 0
     },
     {
@@ -265,10 +265,7 @@
       "repo": "lizhu-gsplat",
       "url": "https://github.com/boyangwang1991-design/lizhu-gsplat.git",
       "visibility": "public",
-      "local_found": true,
-      "commit": "07b11cb66403bd5cf0f341ae65541449c9e55529",
-      "branch": "main",
-      "dirty": false,
+      "local_found": false,
       "cores_count": 0
     },
     {
@@ -276,14 +273,1270 @@
       "repo": "xuanniao-wlan",
       "url": "https://github.com/boyangwang1991-design/xuanniao-wlan.git",
       "visibility": "public",
-      "local_found": true,
-      "commit": "b686bbf5cdbfb30a3204e44b93bfbc38b8249d39",
-      "branch": "main",
-      "dirty": false,
+      "local_found": false,
       "cores_count": 0
     }
   ],
   "cores": [
+    {
+      "vlnv": "aixsilicon:example:apb_target:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "examples/apb_target/apb_target_example.core",
+      "doc_entry": "examples/apb_target/README.md",
+      "description": "Minimal APB target consumer example (skeleton)",
+      "depends": [
+        "aixsilicon:interface:apb:1.0.0"
+      ],
+      "targets": [
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:ahb_lite:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/ahb_lite/interface_ahb_lite.core",
+      "doc_entry": "bus/ahb_lite/README.md",
+      "description": "AIXSILICON AHB-Lite interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:alert:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/alert/interface_alert.core",
+      "doc_entry": "system/alert/README.md",
+      "description": "AIXSILICON alert interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:apb:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/apb/apb4/interface_apb.core",
+      "doc_entry": "bus/apb/apb4/README.md",
+      "description": "AIXSILICON AMBA APB4 interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:apb3:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/apb/apb3/interface_apb3.core",
+      "doc_entry": "bus/apb/apb3/README.md",
+      "description": "AIXSILICON AMBA APB3 interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:axi:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/axi/interface_axi.core",
+      "doc_entry": "bus/axi/README.md",
+      "description": "AIXSILICON AXI4 interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:axi_lite:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/axi_lite/interface_axi_lite.core",
+      "doc_entry": "bus/axi_lite/README.md",
+      "description": "AIXSILICON AXI4-Lite interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:axi_stream:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/axi_stream/interface_axi_stream.core",
+      "doc_entry": "bus/axi_stream/README.md",
+      "description": "AIXSILICON AXI-Stream interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:cache_maintenance:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/cache_maintenance/interface_cache_maintenance.core",
+      "doc_entry": "memory/cache_maintenance/README.md",
+      "description": "AIXSILICON cache maintenance interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:cci:0.2.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/cci/interface_cci.core",
+      "doc_entry": "bus/cci/README.md",
+      "description": "CCS cci: contract-derived passive SV views",
+      "depends": [],
+      "targets": [
+        "compile_smoke",
+        "contract",
+        "default"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:clock:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/clock/interface_clock.core",
+      "doc_entry": "foundation/clock/README.md",
+      "description": "AIXSILICON clock interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:clock_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/clock_control/interface_clock_control.core",
+      "doc_entry": "system/clock_control/README.md",
+      "description": "AIXSILICON clock control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:common:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "common/interface_common.core",
+      "doc_entry": "common/README.md",
+      "description": "AIXSILICON common interface types (bool/enum/ID/error code utilities)",
+      "depends": [],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:credit_link:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "link/credit_link/interface_credit_link.core",
+      "doc_entry": "link/credit_link/README.md",
+      "description": "AIXSILICON credit link interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:crypto_entropy:0.2.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/crypto_entropy/interface_crypto_entropy.core",
+      "doc_entry": "bus/crypto_entropy/README.md",
+      "description": "CCS crypto_entropy: contract-derived passive SV views",
+      "depends": [],
+      "targets": [
+        "compile_smoke",
+        "contract",
+        "default"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:crypto_mac_call:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/crypto_mac_call/interface_crypto_mac_call.core",
+      "doc_entry": "bus/crypto_mac_call/README.md",
+      "description": "CCS crypto_mac_call: contract-derived passive SV views",
+      "depends": [],
+      "targets": [
+        "compile_smoke",
+        "contract",
+        "default"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:crypto_secret:0.2.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/crypto_secret/interface_crypto_secret.core",
+      "doc_entry": "bus/crypto_secret/README.md",
+      "description": "CCS crypto_secret: contract-derived passive SV views",
+      "depends": [],
+      "targets": [
+        "compile_smoke",
+        "contract",
+        "default"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:crypto_staging:0.2.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/crypto_staging/interface_crypto_staging.core",
+      "doc_entry": "bus/crypto_staging/README.md",
+      "description": "CCS crypto_staging: contract-derived passive SV views",
+      "depends": [],
+      "targets": [
+        "compile_smoke",
+        "contract",
+        "default"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:debug_request:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/debug_request/interface_debug_request.core",
+      "doc_entry": "dft_debug/debug_request/README.md",
+      "description": "AIXSILICON debug request interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:dfx_override:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/dfx_override/interface_dfx_override.core",
+      "doc_entry": "dft_debug/dfx_override/README.md",
+      "description": "AIXSILICON DFX override interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:domain_health:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/domain_health/interface_domain_health.core",
+      "doc_entry": "safety_security/domain_health/README.md",
+      "description": "AIXSILICON domain health interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:ecc_memory_sideband:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/ecc_memory_sideband/interface_ecc_memory_sideband.core",
+      "doc_entry": "memory/ecc_memory_sideband/README.md",
+      "description": "AIXSILICON ECC memory sideband interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:error_report:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/error_report/interface_error_report.core",
+      "doc_entry": "system/error_report/README.md",
+      "description": "AIXSILICON error report interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:event:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/event/interface_event.core",
+      "doc_entry": "foundation/event/README.md",
+      "description": "AIXSILICON event interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:fault_injection_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/fault_injection_control/interface_fault_injection_control.core",
+      "doc_entry": "safety_security/fault_injection_control/README.md",
+      "description": "AIXSILICON fault injection control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:fifo_push_pop:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/fifo_push_pop/interface_fifo_push_pop.core",
+      "doc_entry": "memory/fifo_push_pop/README.md",
+      "description": "AIXSILICON FIFO push/pop interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:gpio:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/gpio/interface_gpio.core",
+      "doc_entry": "peripheral/gpio/README.md",
+      "description": "AIXSILICON GPIO interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_ctrl:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_ctrl/interface_hac_ctrl.core",
+      "doc_entry": "accelerator/hac_if/hac_ctrl/README.md",
+      "description": "AIXSILICON HAC-CTRL task control interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_event:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_event/interface_hac_event.core",
+      "doc_entry": "accelerator/hac_if/hac_event/README.md",
+      "description": "AIXSILICON HAC-EVENT event interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_if:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/interface_hac_if.core",
+      "doc_entry": "accelerator/hac_if/README.md",
+      "description": "AIXSILICON HAC-IF (Hardware Accelerator Core Interface) contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:event:1.0.0",
+        "aixsilicon:interface:ready_valid:1.0.0",
+        "aixsilicon:interface:reset:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "doc",
+        "lint",
+        "lint_sva",
+        "spec"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_lmem:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_lmem/interface_hac_lmem.core",
+      "doc_entry": "accelerator/hac_if/hac_lmem/README.md",
+      "description": "AIXSILICON HAC-LMEM local storage interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_mem:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_mem/interface_hac_mem.core",
+      "doc_entry": "accelerator/hac_if/hac_mem/README.md",
+      "description": "AIXSILICON HAC-MEM system memory access interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_mgmt:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_mgmt/interface_hac_mgmt.core",
+      "doc_entry": "accelerator/hac_if/hac_mgmt/README.md",
+      "description": "AIXSILICON HAC-MGMT management interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:hac_stream:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "accelerator/hac_if/hac_stream/interface_hac_stream.core",
+      "doc_entry": "accelerator/hac_if/hac_stream/README.md",
+      "description": "AIXSILICON HAC-STREAM streaming data interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0",
+        "aixsilicon:interface:hac_if:0.1.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:i2c:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/i2c/interface_i2c.core",
+      "doc_entry": "peripheral/i2c/README.md",
+      "description": "AIXSILICON I2C interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:integrity_sideband:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/integrity_sideband/interface_integrity_sideband.core",
+      "doc_entry": "safety_security/integrity_sideband/README.md",
+      "description": "AIXSILICON integrity sideband interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:interrupt:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/interrupt/interface_interrupt.core",
+      "doc_entry": "system/interrupt/README.md",
+      "description": "AIXSILICON interrupt interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:isolation:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/isolation/interface_isolation.core",
+      "doc_entry": "system/isolation/README.md",
+      "description": "AIXSILICON isolation interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:jtag_dmi:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/jtag_dmi/interface_jtag_dmi.core",
+      "doc_entry": "peripheral/jtag_dmi/README.md",
+      "description": "AIXSILICON JTAG/DMI interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:lbist_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/lbist_control/interface_lbist_control.core",
+      "doc_entry": "dft_debug/lbist_control/README.md",
+      "description": "AIXSILICON LBIST control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:lifecycle_state:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/lifecycle_state/interface_lifecycle_state.core",
+      "doc_entry": "system/lifecycle_state/README.md",
+      "description": "AIXSILICON lifecycle state interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:lockstep_compare:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/lockstep_compare/interface_lockstep_compare.core",
+      "doc_entry": "safety_security/lockstep_compare/README.md",
+      "description": "AIXSILICON lockstep compare interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:mbist_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/mbist_control/interface_mbist_control.core",
+      "doc_entry": "dft_debug/mbist_control/README.md",
+      "description": "AIXSILICON MBIST control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:memory_1r1w:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/memory_1r1w/interface_memory_1r1w.core",
+      "doc_entry": "memory/memory_1r1w/README.md",
+      "description": "AIXSILICON separate read/write port memory interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:memory_1rw:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/memory_1rw/interface_memory_1rw.core",
+      "doc_entry": "memory/memory_1rw/README.md",
+      "description": "AIXSILICON single-port read/write memory interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:memory_tdp:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/memory_tdp/interface_memory_tdp.core",
+      "doc_entry": "memory/memory_tdp/README.md",
+      "description": "AIXSILICON true dual port memory interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:noc_flit:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "link/noc_flit/interface_noc_flit.core",
+      "doc_entry": "link/noc_flit/README.md",
+      "description": "AIXSILICON NoC flit interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:obi:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/obi/interface_obi.core",
+      "doc_entry": "bus/obi/README.md",
+      "description": "AIXSILICON RISC-V OBI interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:packet_stream:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "link/packet_stream/interface_packet_stream.core",
+      "doc_entry": "link/packet_stream/README.md",
+      "description": "AIXSILICON packet stream interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:pad_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/pad_control/interface_pad_control.core",
+      "doc_entry": "peripheral/pad_control/README.md",
+      "description": "AIXSILICON pad control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:performance_event:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/performance_event/interface_performance_event.core",
+      "doc_entry": "dft_debug/performance_event/README.md",
+      "description": "AIXSILICON performance event interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:pll_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/pll_control/interface_pll_control.core",
+      "doc_entry": "peripheral/pll_control/README.md",
+      "description": "AIXSILICON PLL control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:power_state:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/power_state/interface_power_state.core",
+      "doc_entry": "system/power_state/README.md",
+      "description": "AIXSILICON power state interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:pwm:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/pwm/interface_pwm.core",
+      "doc_entry": "peripheral/pwm/README.md",
+      "description": "AIXSILICON PWM interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:ready_valid:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/ready_valid/interface_ready_valid.core",
+      "doc_entry": "foundation/ready_valid/README.md",
+      "description": "AIXSILICON ready/valid stream interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:reg_native:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/reg_native/interface_reg_native.core",
+      "doc_entry": "memory/reg_native/README.md",
+      "description": "AIXSILICON native register interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:req_ack:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/req_ack/interface_req_ack.core",
+      "doc_entry": "foundation/req_ack/README.md",
+      "description": "AIXSILICON request/acknowledge interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:reset:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/reset/interface_reset.core",
+      "doc_entry": "foundation/reset/README.md",
+      "description": "AIXSILICON reset interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:reset_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/reset_control/interface_reset_control.core",
+      "doc_entry": "system/reset_control/README.md",
+      "description": "AIXSILICON reset control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:retention:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "system/retention/interface_retention.core",
+      "doc_entry": "system/retention/README.md",
+      "description": "AIXSILICON retention interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:rom:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "memory/rom/interface_rom.core",
+      "doc_entry": "memory/rom/README.md",
+      "description": "AIXSILICON ROM interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:safety_event:1.0.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/safety_event/interface_safety_event.core",
+      "doc_entry": "safety_security/safety_event/README.md",
+      "description": "AIXSILICON safety event interface contract and views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:scan_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/scan_control/interface_scan_control.core",
+      "doc_entry": "dft_debug/scan_control/README.md",
+      "description": "AIXSILICON scan control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:security_violation:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/security_violation/interface_security_violation.core",
+      "doc_entry": "safety_security/security_violation/README.md",
+      "description": "AIXSILICON security violation interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:spi:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/spi/interface_spi.core",
+      "doc_entry": "peripheral/spi/README.md",
+      "description": "AIXSILICON SPI interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:status_control:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "foundation/status_control/interface_status_control.core",
+      "doc_entry": "foundation/status_control/README.md",
+      "description": "AIXSILICON status/control interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:tilelink_ul:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "bus/tilelink_ul/interface_tilelink_ul.core",
+      "doc_entry": "bus/tilelink_ul/README.md",
+      "description": "AIXSILICON TileLink-UL interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:trace_stream:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "dft_debug/trace_stream/interface_trace_stream.core",
+      "doc_entry": "dft_debug/trace_stream/README.md",
+      "description": "AIXSILICON trace stream interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:uart:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "peripheral/uart/interface_uart.core",
+      "doc_entry": "peripheral/uart/README.md",
+      "description": "AIXSILICON UART interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
+    {
+      "vlnv": "aixsilicon:interface:watchdog_service:0.1.0",
+      "repo_id": "hwif",
+      "repo": "aixsilicon_hwif_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_hwif_repo.git",
+      "core_path": "safety_security/watchdog_service/interface_watchdog_service.core",
+      "doc_entry": "safety_security/watchdog_service/README.md",
+      "description": "AIXSILICON watchdog service interface contract and SystemVerilog views",
+      "depends": [
+        "aixsilicon:interface:common:1.0.0"
+      ],
+      "targets": [
+        "contract",
+        "default",
+        "lint"
+      ],
+      "commit": "f32909ef4a1829484940d9cea907ee843aa734f3"
+    },
     {
       "vlnv": "aixsilicon:cbb:accumulator:0.1.0",
       "repo_id": "cbb",
@@ -299,7 +1552,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:adder_subtractor:0.1.0",
@@ -313,7 +1566,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:address_decoder:0.1.0",
@@ -327,7 +1580,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:async_fifo:0.1.0",
@@ -345,7 +1598,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:binary_mux:0.1.0",
@@ -359,7 +1612,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:byte_bit_order_converter:0.1.0",
@@ -373,7 +1626,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:comparator:0.1.0",
@@ -387,7 +1640,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:constant_multiplier:0.1.0",
@@ -402,7 +1655,7 @@
         "default",
         "sim"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:constant_multiplier_generated:0.1.0",
@@ -416,7 +1669,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:cycle_busy_idle_counter:0.1.0",
@@ -432,7 +1685,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:data_control_aligner:0.1.0",
@@ -448,7 +1701,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:decoder:0.1.0",
@@ -462,7 +1715,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:event_collector:0.1.0",
@@ -478,7 +1731,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:event_counter:0.1.0",
@@ -492,7 +1745,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:event_edge_detector:0.1.0",
@@ -506,7 +1759,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:fixed_delay_line:0.1.0",
@@ -520,7 +1773,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:fixed_priority_arbiter:0.1.0",
@@ -537,7 +1790,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:gray_binary_converter:0.1.0",
@@ -551,7 +1804,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:handshake_synchronizer:0.1.0",
@@ -568,7 +1821,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:incrementer_decrementer:0.1.0",
@@ -585,7 +1838,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:lockstep_comparator:1.0.0",
@@ -600,7 +1853,7 @@
         "default",
         "sim"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:modulo_counter:0.1.0",
@@ -614,7 +1867,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:onehot_checker:0.1.0",
@@ -628,7 +1881,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:onehot_mux:0.1.0",
@@ -644,7 +1897,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:packet_locking_arbiter:0.1.0",
@@ -663,7 +1916,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:parallel_data_fetch:0.1.0",
@@ -680,7 +1933,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:parameter_register:0.1.0",
@@ -694,7 +1947,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:parity_gen_check:0.1.0",
@@ -711,7 +1964,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:popcount:0.1.0",
@@ -728,7 +1981,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:priority_encoder:0.1.0",
@@ -742,7 +1995,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:pulse_stretcher_compressor:0.1.0",
@@ -756,7 +2009,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:reset_synchronizer:0.1.0",
@@ -770,7 +2023,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:round_robin_arbiter:0.1.0",
@@ -787,7 +2040,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
@@ -801,7 +2054,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:skid_buffer:0.2.0",
@@ -818,7 +2071,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:sticky_status_register:0.1.0",
@@ -832,7 +2085,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:stream_demux:0.1.0",
@@ -848,7 +2101,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:stream_mux:0.1.0",
@@ -864,7 +2117,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:sync_fifo:0.1.0",
@@ -881,7 +2134,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:timeout_monitor:0.1.0",
@@ -895,7 +2148,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:timer_core:0.1.0",
@@ -909,7 +2162,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:token_credit_counter:0.1.0",
@@ -923,7 +2176,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:up_down_counter:0.1.0",
@@ -937,7 +2190,7 @@
       "targets": [
         "default"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:cbb:weighted_rr_arbiter:0.1.0",
@@ -954,7 +2207,7 @@
         "sim",
         "synth"
       ],
-      "commit": "b76e6854efb1ea65dde5cd3c1d7d48d15cde433f"
+      "commit": "fd3352edb74df0fdcf24f612753eb97a92b7e203"
     },
     {
       "vlnv": "aixsilicon:ip:axi_mpu:1.0.0",
@@ -970,7 +2223,7 @@
         "elaboration",
         "lint"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:doorbell_controller:0.1.0",
@@ -999,7 +2252,7 @@
         "ut_power",
         "uvm"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:gpio:0.1.0",
@@ -1034,7 +2287,7 @@
         "ut_gpio_security",
         "uvm"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:hardware_semaphore:0.1.0",
@@ -1059,7 +2312,7 @@
         "ut",
         "ut_csr"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:jtag_tap:0.1.0",
@@ -1091,7 +2344,7 @@
         "ut_jtag_tap",
         "ut_jtag_tap_if_wrapper"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:mailbox:0.1.0",
@@ -1122,7 +2375,7 @@
         "ut_mailbox_retention",
         "uvm"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:seq_ctrl:1.0.0",
@@ -1147,7 +2400,7 @@
         "ut_seq_ctrl_engine",
         "uvmsim"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:spi2apb_bridge:0.1.0",
@@ -1179,7 +2432,7 @@
         "ut_spi2apb_spi",
         "ut_spi2apb_spi_phy"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:spi_master:1.0.0",
@@ -1200,7 +2453,7 @@
         "smoke",
         "synth"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:udma:1.0.0",
@@ -1314,7 +2567,7 @@
         "uvm_ppa400",
         "uvm_smoke"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:ip:watchdog:1.0.0",
@@ -1342,7 +2595,7 @@
         "ut_channel",
         "ut_top"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
       "vlnv": "aixsilicon:verification:udma_ral:1.0.0",
@@ -1360,49 +2613,459 @@
       "targets": [
         "uvm_ral"
       ],
-      "commit": "73c33bfa095ba2beb5d335cdf88302acb31e487b"
+      "commit": "292905eeb838665c8094b002bd1f4d1c38a43d4d"
     },
     {
-      "vlnv": "aixsilicon:vip:apb:1.0.0",
+      "vlnv": "aix:dv:common_all:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_all.core",
+      "doc_entry": "README.md",
+      "description": "聚合 Core：仅聚合依赖，方便项目一次引入全部公共组件。 约束：不增加新的运行时全局对象；不改变子 Core 编译宏； 不隐式启用 DPI；不隐式启用 coverage；不引入任何 VIP。 项目可只依赖需要的子 Core。",
+      "depends": [
+        "aix:dv:common_memory:1.0.0",
+        "aix:dv:common_ral:1.0.0",
+        "aix:dv:common_runtime:1.0.0",
+        "aix:dv:common_scoreboard:1.0.0",
+        "aix:dv:common_types:1.0.0",
+        "aix:dv:common_utils:1.0.0",
+        "aix:dv:common_uvm:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "package",
+        "rtl_smoke",
+        "smoke"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_memory:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_mem.core",
+      "doc_entry": "README.md",
+      "description": "DV Common Memory 组件：稀疏/密集镜像、byte enable、unknown policy、 backdoor/frontdoor 抽象与 ECC 数据辅助。",
+      "depends": [
+        "aix:dv:common_types:1.0.0",
+        "aix:dv:common_utils:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_ral:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_ral.core",
+      "doc_entry": "README.md",
+      "description": "DV Common RAL/CSR 公共能力：dv_ral_base 扩展、公共 CSR sequence（smoke/reset/rw/bit-bash）、 adapter/predictor 连接契约。具体总线 RAL adapter 由 VIP 提供。",
+      "depends": [
+        "aix:dv:common_runtime:1.0.0",
+        "aix:dv:common_types:1.0.0",
+        "aix:dv:common_uvm:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_runtime:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_runtime.core",
+      "doc_entry": "README.md",
+      "description": "DV Common L2 运行时服务：log、status、failure、timeout、watchdog、 reset service、config snapshot、run manifest。 Service 统一生命周期：configure → start → reset_notify → quiesce → drain → finalize。",
+      "depends": [
+        "aix:dv:common_types:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "smoke",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_scoreboard:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_scoreboard.core",
+      "doc_entry": "README.md",
+      "description": "DV Common Scoreboard 组件：dv_scoreboard_base、in-order/out-of-order matcher、 compare policy、flush/drain 机制与结构化 diff。 业务层负责 transaction key、compare policy、reference model 调用与 reset 业务预期。",
+      "depends": [
+        "aix:dv:common_runtime:1.0.0",
+        "aix:dv:common_types:1.0.0",
+        "aix:dv:common_utils:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "negative",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_types:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_types.core",
+      "doc_entry": "README.md",
+      "description": "DV Common L0 基础类型与契约。status/severity/result/ID/time 等公共类型， service lifecycle / reset-aware / drainable 接口契约，test/run/failure/metric 结构。",
+      "depends": [],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_utils:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_utils.core",
+      "doc_entry": "README.md",
+      "description": "DV Common L1 工具层：typed queue、bounded queue、ID 分配、compare、data、stats 等。 本层尽量避免 UVM 依赖，部分工具可用于非 UVM 测试台。",
+      "depends": [
+        "aix:dv:common_types:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "unit"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aix:dv:common_uvm:1.0.0",
+      "repo_id": "dv-common",
+      "repo": "aixsilicon_dv_common",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_dv_common.git",
+      "core_path": "fusesoc/aix_dv_common_uvm.core",
+      "doc_entry": "README.md",
+      "description": "DV Common L4 UVM 框架：dv_base_test、dv_base_virtual_sequence、 dv_virtual_sequencer_base、env contract、reset sequence。 dv_base_test 只负责最小测试生命周期与公共服务装配，不实例化任何具体 VIP。",
+      "depends": [
+        "aix:dv:common_runtime:1.0.0",
+        "aix:dv:common_types:1.0.0"
+      ],
+      "targets": [
+        "compile",
+        "default",
+        "lint",
+        "smoke"
+      ],
+      "commit": "357b41c09aceb698b4a4811ee5013d0b3f40a679"
+    },
+    {
+      "vlnv": "aixsilicon:example:axi4_consumer:1.0.0",
       "repo_id": "vip",
       "repo": "aixsilicon_vip_repo",
       "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
-      "core_path": "vip/amba/apb/aixsilicon_vip_apb_1.0.0.core",
+      "core_path": "vip/amba/axi4/examples/consumer.core",
+      "doc_entry": "README.md",
+      "description": "Public API sequences, four roles and heterogeneous AXI4/AXI4-Lite instances",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:examples:axis_consumer:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4_stream/examples/consumer.core",
+      "doc_entry": "README.md",
+      "description": "External-style consumer of the AXI4-Stream VIP default library",
+      "depends": [
+        "aixsilicon:vip:axi4_stream:2.0.0"
+      ],
+      "targets": [
+        "sim"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:experimental:axi4_predictor:0.1.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/experimental/predictor.core",
+      "doc_entry": "README.md",
+      "description": "P1 experimental little-endian RAL predictor, separately qualified",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_anti_masked_stall:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/anti_masked_stall.core",
+      "doc_entry": "README.md",
+      "description": "Selected-byte stability with masked X/Z changes and legal READY behavior",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_binding_fail:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/binding_fail.core",
+      "doc_entry": "README.md",
+      "description": "Expected-failure physical and runtime binding guards",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "lite",
+        "physical",
+        "physical_lite"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_bounds:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/bounds.core",
+      "doc_entry": "README.md",
+      "description": "Physical address/ID/USER boundaries and absent ID branch",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "trimmed"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_config_modes:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/config_modes.core",
+      "doc_entry": "README.md",
+      "description": "Independent public API test of idle modes and positive drive delay",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_exclusive_overlap:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/exclusive_overlap.core",
+      "doc_entry": "README.md",
+      "description": "Delayed failing exclusive read must not clear a newer same-ID reservation",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_outstanding16:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/outstanding16.core",
+      "doc_entry": "README.md",
+      "description": "Per-channel capacity 16 and simultaneous mixed depth 32 with ordered responses",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_reset_interleave:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/reset_interleave.core",
+      "doc_entry": "README.md",
+      "description": "Short asynchronous reset during full outstanding read interleaving",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_same_id_negative:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/same_id_negative.core",
+      "doc_entry": "README.md",
+      "description": "Observable same-ID response reordering and legal cross-ID ordering control",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:test:axi4_stress:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/self_test/stress.core",
+      "doc_entry": "README.md",
+      "description": "Random independent channel stalls and delays at full mixed outstanding",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:vip:ahb:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/ahb/aixsilicon_vip_ahb_1.0.0.core",
+      "doc_entry": "vip/amba/ahb/README.md",
+      "description": "Self-contained AHB-Lite/AHB5 UVM VIP; clean SSOT implementation",
+      "depends": [],
+      "targets": [
+        "default",
+        "example"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:vip:apb:2.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/apb/aixsilicon_vip_apb_2.0.0.core",
       "doc_entry": "vip/amba/apb/README.md",
-      "description": "AIXSILICON apb VIP（APB3/APB4/APB5，Requester/Completer/Passive， Checker+SVA-first，Coverage，RAL）。",
+      "description": "Self-contained APB3/APB4/APB5 UVM 1.2 VIP with runnable APB4 examples",
       "depends": [],
       "targets": [
         "default",
-        "lint",
-        "regression",
-        "smoke"
+        "example"
       ],
-      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
     },
     {
-      "vlnv": "aixsilicon:vip:axi4:1.0.0",
+      "vlnv": "aixsilicon:vip:axi4:2.0.0",
       "repo_id": "vip",
       "repo": "aixsilicon_vip_repo",
       "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
-      "core_path": "vip/amba/axi4/aixsilicon_vip_axi4_1.0.0.core",
+      "core_path": "vip/amba/axi4/axi4.core",
       "doc_entry": "vip/amba/axi4/README.md",
-      "description": "AIXSILICON axi4 VIP。",
+      "description": "Self-contained AXI4/AXI4-Lite UVM VIP, clean API generation 2",
       "depends": [],
       "targets": [
         "default",
-        "lint",
-        "regression",
-        "smoke"
+        "rtl",
+        "smoke",
+        "sva",
+        "unit"
       ],
-      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:vip:axi4_faults:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/faults/faults.core",
+      "doc_entry": "README.md",
+      "description": "Explicit safety-gated negative pin stimulus for AXI4 VIP",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "test"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:vip:axi4_source_contract:1.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4/contracts/source_contract.core",
+      "doc_entry": "README.md",
+      "description": "Source-intent VALID independence assertion for bound source eligibility",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "test"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
     },
     {
       "vlnv": "aixsilicon:vip:axi4_stream:1.0.0",
       "repo_id": "vip",
       "repo": "aixsilicon_vip_repo",
       "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
-      "core_path": "vip/amba/axi4_stream/aixsilicon_vip_axi4_stream_1.0.0.core",
-      "doc_entry": "vip/amba/axi4_stream/README.md",
+      "core_path": "vip/amba/axi4_stream/legacy_ref/aixsilicon_vip_axi4_stream_1.0.0.core",
+      "doc_entry": "README.md",
       "description": "",
       "depends": [],
       "targets": [
@@ -1414,7 +3077,25 @@
         "smoke",
         "unit_sim"
       ],
-      "commit": "9867378245d32b55108bea73580215a951b0eae9"
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
+    },
+    {
+      "vlnv": "aixsilicon:vip:axi4_stream:2.0.0",
+      "repo_id": "vip",
+      "repo": "aixsilicon_vip_repo",
+      "url": "https://github.com/boyangwang1991-design/aixsilicon_vip_repo.git",
+      "core_path": "vip/amba/axi4_stream/axi4_stream.core",
+      "doc_entry": "vip/amba/axi4_stream/README.md",
+      "description": "Strongly typed AXI4-Stream UVM VIP; independent SVA and no-UVM semantics",
+      "depends": [],
+      "targets": [
+        "checker_only",
+        "default",
+        "example",
+        "sim",
+        "unit"
+      ],
+      "commit": "967cbe5b34d160587a8e071d8e498fbe793a803d"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_aes:0.1.0",
@@ -1440,7 +3121,7 @@
         "ut_math",
         "uvm"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_ascon:0.1.0",
@@ -1497,7 +3178,7 @@
         "uvm_hash",
         "uvm_parameter"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_chacha_poly:0.1.0",
@@ -1525,7 +3206,7 @@
         "ut_poly",
         "ut_top"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_sha2:0.1.0",
@@ -1567,7 +3248,7 @@
         "ut_crypto_sha2_startup_path",
         "ut_crypto_sha2_task_controller"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_shell_dma:0.1.0",
@@ -1588,7 +3269,7 @@
         "lint",
         "synth"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
       "vlnv": "aixsilicon:ip:crypto_shell_stream:0.1.0",
@@ -1621,210 +3302,28 @@
         "ut_crypto_stream_staging",
         "ut_crypto_stream_stats"
       ],
-      "commit": "a2538ce88016337465a74f114237a6ce8706b499"
+      "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
-      "vlnv": "aixsilicon:ip:pqc:0.1.0",
+      "vlnv": "aixsilicon:ip:xiezhi_pqc:2.0.0",
       "repo_id": "xiezhi-pqc",
       "repo": "xiezhi-pqc",
       "url": "https://github.com/boyangwang1991-design/xiezhi-pqc.git",
-      "core_path": "aixsilicon_ip_pqc.core",
+      "core_path": "xiezhi_pqc.core",
       "doc_entry": "README.md",
-      "description": "PQC candidate RTL and self-checking module unit tests",
+      "description": "Xiezhi PQC v2 Post-Quantum Cryptography Accelerator (ML-KEM + ML-DSA, 28nm / 200 MHz)",
       "depends": [
-        "aixsilicon:vip:apb:1.0.0",
-        "aixsilicon:vip:axi4:1.0.0"
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
       ],
       "targets": [
-        "cdc",
         "default",
-        "elab",
         "lint",
-        "synth",
-        "ut_pqc_algorithm_random_bridge",
-        "ut_pqc_apb_if",
-        "ut_pqc_axi_read_arb",
-        "ut_pqc_clear_boundaries",
-        "ut_pqc_cmd_frontend",
-        "ut_pqc_codec",
-        "ut_pqc_codec_math",
-        "ut_pqc_codec_sram",
-        "ut_pqc_command_security_context",
-        "ut_pqc_csr",
-        "ut_pqc_desc_fetch",
-        "ut_pqc_desc_validate",
-        "ut_pqc_dma",
-        "ut_pqc_dma_cancel",
-        "ut_pqc_dma_overflow",
-        "ut_pqc_dma_sram",
-        "ut_pqc_dsa_keygen",
-        "ut_pqc_dsa_replay",
-        "ut_pqc_dsa_seq",
-        "ut_pqc_dsa_sign",
-        "ut_pqc_dsa_sign_math",
-        "ut_pqc_dsa_verify",
-        "ut_pqc_ecc_sram",
-        "ut_pqc_engine_cancel",
-        "ut_pqc_failure_completion",
-        "ut_pqc_fault_ctrl",
-        "ut_pqc_frontend_crc",
-        "ut_pqc_keccak",
-        "ut_pqc_keccak_boundaries",
-        "ut_pqc_keccak_masked_round",
-        "ut_pqc_kem_decaps",
-        "ut_pqc_kem_encaps",
-        "ut_pqc_kem_keygen",
-        "ut_pqc_kem_select",
-        "ut_pqc_kem_seq",
-        "ut_pqc_key_custody",
-        "ut_pqc_key_enrollment_stage",
-        "ut_pqc_key_lease_table",
-        "ut_pqc_key_slots",
-        "ut_pqc_masked_and",
-        "ut_pqc_masked_random_path",
-        "ut_pqc_pkg",
-        "ut_pqc_poly_engine",
-        "ut_pqc_random_service",
-        "ut_pqc_retirement_clear",
-        "ut_pqc_sampler",
-        "ut_pqc_sampler_config",
-        "ut_pqc_sampler_dsa",
-        "ut_pqc_secure_sram_ctrl",
-        "ut_pqc_security_boundary",
-        "ut_pqc_selftest",
-        "ut_pqc_seq_dispatch",
-        "ut_pqc_sram_buffer_plan",
-        "ut_pqc_sram_byte_access",
-        "ut_pqc_sram_page_authority",
-        "ut_pqc_top",
-        "ut_pqc_top_review",
-        "ut_pqc_work_key_context",
-        "ut_pqc_work_key_ram",
-        "uvm",
-        "uvm_cov"
+        "sim_ut_top",
+        "sim_uvm",
+        "synth"
       ],
-      "commit": "e2b26aef128343af3422bb1b2a2b66f5d72aa683"
-    },
-    {
-      "vlnv": "aixsilicon:ip:interrupt_aggregator:0.1.0",
-      "repo_id": "baihu-irq",
-      "repo": "baihu-irq",
-      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
-      "core_path": "interrupt_aggregator/aixsilicon_ip_interrupt_aggregator.core",
-      "doc_entry": "interrupt_aggregator/README.md",
-      "description": "Parameterized virtual interrupt aggregator with APB4 CSR, bitmap/counter/queue aggregation, notification scheduling, cascade, safety and diagnostics.",
-      "depends": [],
-      "targets": [
-        "default",
-        "lint"
-      ],
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0"
-    },
-    {
-      "vlnv": "aixsilicon:ip:interrupt_gateway:0.1.0",
-      "repo_id": "baihu-irq",
-      "repo": "baihu-irq",
-      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
-      "core_path": "interrupt_gateway/aixsilicon_ip_interrupt_gateway.core",
-      "doc_entry": "interrupt_gateway/README.md",
-      "description": "Interrupt Gateway Standard/Enterprise RTL candidate, UVM scenarios and module checks",
-      "depends": [
-        "aixsilicon:vip:apb:1.0.0"
-      ],
-      "targets": [
-        "cdc",
-        "default",
-        "elab_top",
-        "lint_top",
-        "rdc",
-        "synth",
-        "ut_gw_apb",
-        "ut_gw_safety",
-        "ut_gw_scheduler",
-        "ut_gw_sec",
-        "ut_gw_source",
-        "ut_gw_sync",
-        "ut_gw_top",
-        "ut_gw_trace",
-        "uvm"
-      ],
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0"
-    },
-    {
-      "vlnv": "aixsilicon:ip:plic:0.1.0",
-      "repo_id": "baihu-irq",
-      "repo": "baihu-irq",
-      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
-      "core_path": "plic/aixsilicon_ip_plic.core",
-      "doc_entry": "plic/README.md",
-      "description": "PLIC BASE/ENG RTL candidate and module checks",
-      "depends": [
-        "aixsilicon:cbb:fixed_priority_arbiter:0.1.0",
-        "aixsilicon:vip:apb:1.0.0"
-      ],
-      "targets": [
-        "cdc",
-        "default",
-        "elab_arbiter",
-        "elab_diag",
-        "elab_gateway",
-        "elab_power",
-        "elab_service",
-        "elab_top",
-        "formal_event",
-        "lint_arbiter",
-        "lint_diag",
-        "lint_gateway",
-        "lint_power",
-        "lint_service",
-        "lint_top",
-        "rdc",
-        "synth",
-        "ut_plic_arbiter",
-        "ut_plic_csr_bridge",
-        "ut_plic_diag",
-        "ut_plic_extension_csr",
-        "ut_plic_gateway",
-        "ut_plic_gateway_cdc",
-        "ut_plic_power",
-        "ut_plic_read_path",
-        "ut_plic_register_wiring",
-        "ut_plic_service",
-        "ut_plic_standard_csr",
-        "ut_plic_top",
-        "uvm"
-      ],
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0"
-    },
-    {
-      "vlnv": "aixsilicon:test:picorv32:0.0.0",
-      "repo_id": "baihu-irq",
-      "repo": "baihu-irq",
-      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
-      "core_path": "plic/verification/cpu_probe/picorv32.core",
-      "doc_entry": "plic/verification/cpu_probe/README.md",
-      "description": "Test-only ISC-licensed CPU pinned to an immutable upstream revision",
-      "depends": [],
-      "targets": [
-        "default"
-      ],
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0"
-    },
-    {
-      "vlnv": "aixsilicon:test:plic_cpu_probe:0.1.0",
-      "repo_id": "baihu-irq",
-      "repo": "baihu-irq",
-      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
-      "core_path": "plic/verification/cpu_probe/cpu_probe.core",
-      "doc_entry": "plic/verification/cpu_probe/README.md",
-      "description": "Independent CPU/toolchain/IRQ fixture capability check, without PLIC",
-      "depends": [
-        "aixsilicon:test:picorv32:0.0.0"
-      ],
-      "targets": [
-        "sim"
-      ],
-      "commit": "f66be01440b597ca87b0893250e9e55174b8e0d0"
+      "commit": "a54684eb81c9f7750341a75c483e65d505846c64"
     },
     {
       "vlnv": "baize:memory:tcm_adapter:0.1.0",
@@ -1918,1149 +3417,19 @@
       "commit": "90e5ab5dc5e2bdc32cefd611a5abd7655c0a9c93"
     },
     {
-      "vlnv": "aixsilicon:ip:sumi:0.1.0",
+      "vlnv": "aixsilicon:ip:sumi_compress:2.0.0",
       "repo_id": "sumi-compress",
       "repo": "sumi-compress",
       "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi.core",
-      "doc_entry": "ip/README.md",
-      "description": "SUMI unified product; leaf/CSR targets are incremental checks, not complete product signoff",
-      "depends": [
-        "aixsilicon:cbb:priority_encoder:0.1.0",
-        "aixsilicon:cbb:round_robin_arbiter:0.1.0",
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0",
-        "aixsilicon:vip:apb:1.0.0",
-        "aixsilicon:vip:axi4:1.1.0"
-      ],
-      "targets": [
-        "admission_diag_synth",
-        "admission_lint",
-        "admission_synth",
-        "admission_ut",
-        "apbbridge_lint",
-        "apbbridge_original_ut",
-        "apbbridge_ut",
-        "bankmux_lint",
-        "bankmux_synth",
-        "bankmux_ut",
-        "buffer_lint",
-        "buffer_synth",
-        "buffer_ut",
-        "candidates_lint",
-        "candidates_synth",
-        "candidates_ut",
-        "chash_array_synth",
-        "chash_array_ut",
-        "chash_bank_lint",
-        "chash_bank_synth",
-        "chash_bank_ut",
-        "chash_batch_lint",
-        "chash_batch_synth",
-        "chash_batch_ut",
-        "chash_budget_lint",
-        "chash_budget_synth",
-        "chash_budget_ut",
-        "chash_channel_lint",
-        "chash_channel_synth",
-        "chash_channel_ut",
-        "chash_gather_lint",
-        "chash_gather_synth",
-        "chash_gather_ut",
-        "chash_lint",
-        "chash_path_ut",
-        "chash_queue_budget_lint",
-        "chash_queue_budget_synth",
-        "chash_queue_budget_ut",
-        "chash_queue_lint",
-        "chash_queue_synth",
-        "chash_queue_ut",
-        "chash_synth",
-        "chash_ut",
-        "childcompose_lint",
-        "childcompose_ut",
-        "childsnap_lint",
-        "childsnap_max_lint",
-        "childsnap_max_synth",
-        "childsnap_synth",
-        "childsnap_ut",
-        "clane_elab",
-        "clane_lint",
-        "clane_pipeline_ut",
-        "clane_synth",
-        "clane_ut",
-        "commit_lint",
-        "commit_synth",
-        "commit_ut",
-        "contextcompose_lint",
-        "contextcompose_ut",
-        "contextsnap_lint",
-        "contextsnap_max_lint",
-        "contextsnap_max_synth",
-        "contextsnap_synth",
-        "contextsnap_ut",
-        "copy_lint",
-        "copy_synth",
-        "copy_ut",
-        "csr_smoke",
-        "datapath_lint",
-        "datapath_synth",
-        "datapath_ut",
-        "dlane_block_perf_ut",
-        "dlane_elab",
-        "dlane_lint",
-        "dlane_pipeline_perf_ut",
-        "dlane_roundtrip_ut",
-        "dlane_synth",
-        "dlane_ut",
-        "dmafault_lint",
-        "dmafault_ut",
-        "egress_lint",
-        "egress_synth",
-        "egress_ut",
-        "executor_lint",
-        "executor_synth",
-        "executor_ut",
-        "extent_lint",
-        "extent_path_ut",
-        "extent_synth",
-        "extent_ut",
-        "faultcapture_diag_synth",
-        "faultcapture_lint",
-        "faultcapture_synth",
-        "faultcapture_ut",
-        "faultsnap_lint",
-        "faultsnap_synth",
-        "faultsnap_ut",
-        "formatter_lint",
-        "formatter_source_ut",
-        "formatter_synth",
-        "formatter_ut",
-        "grant_broadcast_ut",
-        "grant_control_ut",
-        "grant_dispatch_ut",
-        "grant_lease_ut",
-        "grant_lint",
-        "grant_mode_lint",
-        "grant_mode_synth",
-        "grant_mode_ut",
-        "grant_path_ut",
-        "grant_snapshot_ut",
-        "grant_stop_equiv_ut",
-        "grant_stop_lint",
-        "grant_stop_ut",
-        "grant_synth",
-        "grant_system_ut",
-        "grant_ut",
-        "history_full_pipeline_synth",
-        "history_full_pipeline_ut",
-        "history_lint",
-        "history_pipeline_synth",
-        "history_pipeline_ut",
-        "history_synth",
-        "history_ut",
-        "historyhot_lint",
-        "historyhot_synth",
-        "historyhot_ut",
-        "ids_lint",
-        "ids_synth",
-        "ids_ut",
-        "idwait_lint",
-        "idwait_synth",
-        "idwait_ut",
-        "issuewrite_lint",
-        "issuewrite_synth",
-        "issuewrite_ut",
-        "memory_lint",
-        "memory_synth",
-        "memory_ut",
-        "obscounter_lint",
-        "obscounter_synth",
-        "obscounter_ut",
-        "obsevents_lint",
-        "obsevents_ut",
-        "order_lint",
-        "order_synth",
-        "order_ut",
-        "parent_diag_synth",
-        "parent_lint",
-        "parent_synth",
-        "parent_ut",
-        "parser_lint",
-        "parser_synth",
-        "parser_ut",
-        "plan_lint",
-        "plan_synth",
-        "plan_ut",
-        "publish_lint",
-        "publish_path_ut",
-        "publish_synth",
-        "publish_ut",
-        "record_equiv_ut",
-        "record_lint",
-        "record_path_ut",
-        "record_row_ut",
-        "record_selection_ut",
-        "record_synth",
-        "record_top_diag_synth",
-        "record_top_elab",
-        "record_top_synth",
-        "record_ut",
-        "resetowner_lint",
-        "resetowner_ut",
-        "resultdata_lint",
-        "resultdata_synth",
-        "resultdata_ut",
-        "return_lint",
-        "return_synth",
-        "return_ut",
-        "returnfault_lint",
-        "returnfault_synth",
-        "returnfault_ut",
-        "routecheck_lint",
-        "routecheck_max_lint",
-        "routecheck_ut",
-        "rspqueue_lint",
-        "rspqueue_max_synth",
-        "rspqueue_synth",
-        "rspqueue_ut",
-        "search_lint",
-        "search_synth",
-        "search_ut",
-        "servicesnap_lint",
-        "servicesnap_max_lint",
-        "servicesnap_max_synth",
-        "servicesnap_synth",
-        "servicesnap_ut",
-        "snapshotport_lint",
-        "snapshotport_synth",
-        "snapshotport_ut",
-        "sourcecache_lint",
-        "sourcecache_pipeline_synth",
-        "sourcecache_pipeline_ut",
-        "sourcecache_synth",
-        "sourcecache_ut",
-        "span_lint",
-        "span_synth",
-        "span_ut",
-        "sram_checker_selftest",
-        "top_algoknobs_a_ut",
-        "top_algoknobs_b_ut",
-        "top_copy2_ut",
-        "top_copy3_ut",
-        "top_elab",
-        "top_lint",
-        "top_multicopy_lint",
-        "top_multicopy_ut",
-        "top_multilane_ut",
-        "top_parallel_ut",
-        "top_pipeline_ut",
-        "top_pool_ut",
-        "top_synth",
-        "top_ut",
-        "transactions_lint",
-        "transactions_synth",
-        "transactions_ut",
-        "uvm_admission",
-        "uvm_bypass",
-        "uvm_candidates",
-        "uvm_compression",
-        "uvm_config",
-        "uvm_control_cov_selftest",
-        "uvm_convergence",
-        "uvm_csr",
-        "uvm_decompression",
-        "uvm_dma_errors",
-        "uvm_dma_geometry",
-        "uvm_dma_order",
-        "uvm_history",
-        "uvm_identity_selftest",
-        "uvm_lz4",
-        "uvm_measure",
-        "uvm_memory",
-        "uvm_publish",
-        "uvm_recovery",
-        "uvm_result",
-        "uvm_service",
-        "uvm_snappy",
-        "uvm_snapshot",
-        "uvm_stream",
-        "writer_lint",
-        "writer_synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_common:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/common/aixsilicon_ip_sumi_common.core",
+      "core_path": "sumi_compress.core",
       "doc_entry": "README.md",
-      "description": "Single local SUMI public type package",
+      "description": "SUMI Lossless Compression Accelerator (LZ4 Block / Snappy Raw / Bypass, 300 MHz 28nm)",
       "depends": [],
       "targets": [
-        "default"
+        "default",
+        "synth_top"
       ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_control_supplement_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_control_supplement_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Existing frontend module self-checks in the unified SUMI workspace",
-      "depends": [
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "completion_ut",
-        "fetch_port_ut",
-        "queue_mgr_ut",
-        "record_port_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_early_bounds_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_early_bounds_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Existing aligned C core with equivalent early candidate-window and Block-tail bounds",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_frontend:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/sumi_frontend/aixsilicon_ip_sumi_frontend.core",
-      "doc_entry": "README.md",
-      "description": "M01 bounded final control protocols and independently verified task lifecycle",
-      "depends": [
-        "aixsilicon:cbb:round_robin_arbiter:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "elab",
-        "lint",
-        "synth",
-        "ut_admission",
-        "ut_apb_ctrl",
-        "ut_completion",
-        "ut_dfx_obs",
-        "ut_dispatch",
-        "ut_fetch_port",
-        "ut_lease_port",
-        "ut_mode_port",
-        "ut_mode_reset",
-        "ut_queue_mgr",
-        "ut_record_port",
-        "ut_snapshot_port",
-        "ut_stop_port",
-        "ut_top"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_frontend_candidate:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_frontend_candidate.core",
-      "doc_entry": "ip/README.md",
-      "description": "Internal SUMI integrated compression frontend checks, not a separate product IP",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "cache_buffered_synth",
-        "cache_buffered_ut",
-        "cache_dual_synth",
-        "cache_dual_ut",
-        "cache_future_synth",
-        "cache_future_ut",
-        "cache_lint",
-        "cache_stream16_synth",
-        "cache_stream16_ut",
-        "cache_stream_synth",
-        "cache_stream_ut",
-        "cache_synth",
-        "cache_ut",
-        "clane_history_performance",
-        "clane_history_ut",
-        "clane_ingest_performance",
-        "clane_ingest_ut",
-        "clane_stream_performance",
-        "clane_stream_ut",
-        "dbatch_forward_synth",
-        "dbatch_forward_ut",
-        "dbatch_lint",
-        "dbatch_synth",
-        "dbatch_ut",
-        "dcopy_synth",
-        "dcopy_ut",
-        "dexecutor_compile",
-        "dexecutor_synth",
-        "dexecutor_ut",
-        "dliteral_synth",
-        "dliteral_ut",
-        "dparser_synth",
-        "dparser_ut",
-        "frontend_selector_ut",
-        "half_synth",
-        "half_ut",
-        "hdispatch_lint",
-        "hdispatch_synth",
-        "hdispatch_ut",
-        "hfill_lint",
-        "hfill_synth",
-        "hfill_ut",
-        "history_append_lint",
-        "history_append_synth",
-        "history_append_ut",
-        "history_full_owner_lint",
-        "history_owner_lint",
-        "history_read_lint",
-        "history_read_synth",
-        "history_read_ut",
-        "ingest_late_lint",
-        "ingest_late_synth",
-        "ingest_late_ut",
-        "ingest_lint",
-        "ingest_stream_synth",
-        "ingest_stream_ut",
-        "ingest_synth",
-        "ingest_ut",
-        "lint",
-        "pipeline_perf",
-        "pipeline_search_synth",
-        "pipeline_ut",
-        "router_ut",
-        "selector_lint",
-        "selector_synth",
-        "selector_ut",
-        "source_early_lint",
-        "source_early_synth",
-        "source_early_ut",
-        "source_fill_synth",
-        "source_fill_ut",
-        "source_hit_synth",
-        "source_hit_ut",
-        "store_lint",
-        "store_synth",
-        "store_ut",
-        "synth",
-        "ut",
-        "windows_synth",
-        "worker_cache_ut",
-        "worker_lint",
-        "worker_stream_synth",
-        "worker_stream_ut",
-        "worker_synth",
-        "worker_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_group_compare_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_group_compare_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual C composition with effective per-group comparator parameter and completion-edge prefix capture",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_group_compare_worker:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_group_compare_worker.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated same-service worker group-prefix completion A/B",
-      "depends": [],
-      "targets": [
-        "baseline",
-        "grouped"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_group_compare_worker_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_group_compare_worker_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original worker criteria and old-request scheduling equivalence across actual group widths",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_late_arithmetic_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_late_arithmetic_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual C core with isolated same-cycle late-control arithmetic",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_late_arithmetic_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_late_arithmetic_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Same arrival-budget arithmetic A/B for late ROB retirement and selector control",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_late_arithmetic_rob_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_late_arithmetic_rob_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original diagnostic lifecycle and boundary tests applied to isolated late arithmetic candidate",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_late_arithmetic_selector_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_late_arithmetic_selector_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original diagnostic lifecycle and boundary tests applied to isolated late arithmetic candidate",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_late_arithmetic_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_late_arithmetic_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Exhaustive low-byte, all legal counts/lanes and high-word wrap comparison",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_multiway_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_multiway_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Ways3/4 real Source/History/Formatter integration diagnostic; not named product or timing signoff",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_multiway_gather:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_multiway_gather.core",
-      "doc_entry": "ip/README.md",
-      "description": "Bounded ways3/4 extension; existing named ways1/2 retained",
-      "depends": [],
-      "targets": [
-        "gather_lint",
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_multiway_gather_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_multiway_gather_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Bounded ways3/4 extension; existing named ways1/2 retained",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_multiway_worker:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_multiway_worker.core",
-      "doc_entry": "ip/README.md",
-      "description": "Bounded ways3/4 extension; existing named ways1/2 retained",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_multiway_worker_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_multiway_worker_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Bounded ways3/4 extension; existing named ways1/2 retained",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_parallel_limit_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_parallel_limit_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated actual compression core with parallel narrow limit arithmetic",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_prefix_bank:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_prefix_bank.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated compact prefix packet controller, explicit SRAM boundaries",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_prefix_bank_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_prefix_bank_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Compact prefix packet bank with real synchronous simulation SRAM and independent row oracle",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_prefix_compare:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_prefix_compare.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated exact prefix candidate comparison pipeline, no product adoption",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_prefix_compare_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_prefix_compare_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Independent scalar oracle and lifecycle/II checks of the isolated prefix comparator",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_primary_group_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_primary_group_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current main RTL real C datapath with actual group widths; finite diagnostic only",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_retire_align_lint:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_retire_align_lint.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual 16-bank registered-credit ROB with shared snapshot alignment",
-      "depends": [],
-      "targets": [
-        "rob_lint"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_retire_align_rob_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_retire_align_rob_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated bounded physical retirement command diagnostics",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_retire_credit_clear_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_retire_credit_clear_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated bounded physical retirement command diagnostics",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_align_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_align_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Full snapshot cyclic ROB alignment, same flattened E1 boundaries",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_align_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_align_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Full-field cyclic snapshot alignment diagnostics, no product adoption",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_candidate:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_candidate.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated SUMI pipeline leaf candidate checks; not a separate product IP",
-      "depends": [],
-      "targets": [
-        "fields_lint",
-        "fields_synth",
-        "fields_ut",
-        "full_lint",
-        "full_synth",
-        "full_ut",
-        "lint",
-        "literal_lint",
-        "literal_synth",
-        "literal_ut",
-        "pack_lint",
-        "pack_synth",
-        "pack_ut",
-        "router_lint",
-        "router_synth",
-        "synth",
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_selector_bounds_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_selector_bounds_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual aligned registered-credit ROB plus early candidate-window and Block-tail selector",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_selector_late_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_selector_late_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual aligned registered-credit ROB plus early candidate-window and Block-tail selector",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_selector_primary_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_selector_primary_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual primary ROB wrapper plus selector, complete 16bank/8row/2way feedback; local E1 only",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rob_selector_rotated_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rob_selector_rotated_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Actual registered-credit ROB with shared snapshot alignment and parallel-limit selector",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_rotated_clane:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_rotated_clane.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated compression core with shared full-field ROB head alignment",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_wide_performance",
-        "clane_wide_ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_router_payload:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_router_payload.core",
-      "doc_entry": "ip/README.md",
-      "description": "Same-geometry router payload selection E1 A/B, no SRAM or product adoption",
-      "depends": [],
-      "targets": [
-        "baseline",
-        "onehot"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_router_payload_lint:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_router_payload_lint.core",
-      "doc_entry": "ip/README.md",
-      "description": "Standalone same-shape onehot payload candidate lint",
-      "depends": [],
-      "targets": [
-        "router_lint"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_router_payload_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_router_payload_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original serial scheduler plus cycle comparison to registered-credit baseline; legal traffic and fault ownership",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_registered_rob_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_registered_rob_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary RTL development regression; no formal adoption or timing transfer",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_rob_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_rob_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary RTL development regression; no formal adoption or timing transfer",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_router_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_router_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary RTL development regression; no formal adoption or timing transfer",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_selector_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_selector_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary RTL development regression; no formal adoption or timing transfer",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_worker:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_worker.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary worker local E1, same 375MHz return budget",
-      "depends": [],
-      "targets": [
-        "grouped"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_search_main_worker_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_search_main_worker_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Current primary RTL development regression; no formal adoption or timing transfer",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_selector_bounds_cut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_selector_bounds_cut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Early candidate window and Block tail bounds with unchanged selector latency",
-      "depends": [],
-      "targets": [
-        "synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_selector_early_bounds_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_selector_early_bounds_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original selector lifecycle tests plus independent original distance/limit equivalence across windows and wrap",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_selector_parallel_limit_pow2_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_selector_parallel_limit_pow2_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original selector functional tests and full 32-bit independent limit arithmetic",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_selector_parallel_limit_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_selector_parallel_limit_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Original selector functional tests and full 32-bit independent limit arithmetic",
-      "depends": [],
-      "targets": [
-        "ut"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_source_copies_ut:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_source_copies_ut.core",
-      "doc_entry": "ip/README.md",
-      "description": "Independent source-copy ownership FIFO UT, not a product configuration",
-      "depends": [],
-      "targets": [
-        "default"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
-    },
-    {
-      "vlnv": "aixsilicon:ip:sumi_wide_candidate:0.1.0",
-      "repo_id": "sumi-compress",
-      "repo": "sumi-compress",
-      "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
-      "core_path": "ip/aixsilicon_ip_sumi_wide_candidate.core",
-      "doc_entry": "ip/README.md",
-      "description": "Isolated wide compression candidate feedback; not product signoff",
-      "depends": [
-        "aixsilicon:cbb:sync_fifo:0.1.0",
-        "aixsilicon:ip:sumi_common:0.1.0"
-      ],
-      "targets": [
-        "clane_search_synth",
-        "clane_wide_performance",
-        "clane_wide_ut",
-        "half_aligned_synth",
-        "half_aligned_ut",
-        "precomputed_worker_ut",
-        "ready_boundary_synth",
-        "ready_slice_ut",
-        "rob_credit_ut",
-        "wide_ut",
-        "windows_synth",
-        "windows_ut",
-        "worker_ready_synth"
-      ],
-      "commit": "7e2ce4640655416d970e67c31eb51ba71d593cff"
+      "commit": "98e625da0c863e64009e30330f776aafb2a189ce"
     },
     {
       "vlnv": "aixsilicon:ip:can_cmi_fabric:0.1.0",
@@ -3080,431 +3449,502 @@
       "commit": "41f0f8434337837a20437cda9f699f591657df6f"
     },
     {
-      "vlnv": "aixsilicon:ip:ahb2apb_bridge:0.1.0",
+      "vlnv": "aixsilicon:bus:ahb2apb_bridge:0.2.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/bridge/ahb2apb_bridge/aixsilicon_ip_ahb2apb_bridge.core",
+      "core_path": "ips/bridge/ahb2apb_bridge/ahb2apb_bridge.core",
       "doc_entry": "ips/bridge/ahb2apb_bridge/README.md",
-      "description": "AHB-Lite to APB3/APB4 bridge",
+      "description": "Single-beat AHB-Lite to APB bridge with explicit region contracts",
+      "depends": [
+        "aixsilicon:cbb:reset_synchronizer:0.1.0",
+        "aixsilicon:cbb:single_bit_synchronizer:0.1.0"
+      ],
+      "targets": [
+        "default",
+        "synthesis"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:ahb2axi_bridge:1.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/bridge/ahb2axi_bridge/ahb2axi_bridge.core",
+      "doc_entry": "ips/bridge/ahb2axi_bridge/README.md",
+      "description": "AHB-Lite to AXI4/Lite bridge; candidate qualification in docs/verifreport",
       "depends": [
         "aixsilicon:cbb:reset_synchronizer:0.1.0",
         "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
-        "aixsilicon:vip:apb:1.0.0"
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
       ],
       "targets": [
-        "cdc",
+        "axi4",
         "default",
-        "elab",
-        "formal_elab",
-        "lint",
-        "parameter_matrix",
-        "rdc",
-        "sim_apb3",
-        "sim_asymmetric",
-        "sim_async",
-        "sim_fast",
-        "sim_policy",
-        "sim_sync",
-        "sim_timing",
-        "synth",
-        "ut_ahb_to_apb_bridge",
-        "ut_h2p_access_policy",
-        "ut_h2p_apb2_adapter",
-        "ut_h2p_apb_engine",
-        "ut_h2p_diagnostics",
-        "ut_h2p_direct_path",
-        "ut_h2p_hwatchdog",
-        "ut_h2p_link",
-        "ut_h2p_pipeline",
-        "ut_h2p_read_write_path",
-        "ut_h2p_registered_latency",
-        "ut_h2p_reset_async",
-        "ut_h2p_sync_enable",
-        "ut_h2p_timeout",
-        "ut_suite"
+        "lite",
+        "synth"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:ahb2axi_bridge:0.1.0",
+      "vlnv": "aixsilicon:bus:ahb_interconnect:0.1.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/bridge/ahb2axi_bridge/aixsilicon_ip_ahb2axi_bridge.core",
-      "doc_entry": "ips/bridge/ahb2axi_bridge/README.md",
-      "description": "Parameterized AHB-Lite to AXI4/AXI4-Lite bridge",
+      "core_path": "ips/ahb/ahb_interconnect/ahb_interconnect.core",
+      "doc_entry": "ips/ahb/ahb_interconnect/README.md",
+      "description": "AHB-Lite per-beat multi-layer interconnect; explicit example wrapper; candidate qualification in docs/verifreport.",
       "depends": [
-        "aixsilicon:cbb:async_fifo:0.1.0",
-        "aixsilicon:cbb:reset_synchronizer:0.1.0",
-        "aixsilicon:cbb:sync_fifo:0.1.0"
+        "aixsilicon:vip:ahb:1.0.0"
       ],
       "targets": [
         "default",
-        "elab",
-        "lint",
-        "sim",
         "synth",
-        "ut_ahb2axi_bridge_lite",
-        "ut_ahb2axi_bridge_top",
-        "ut_ahb2axi_channel_slice",
-        "ut_ahb2axi_diag",
-        "ut_ahb2axi_engine",
-        "ut_ahb2axi_frontend",
-        "ut_ahb2axi_policy",
-        "ut_ahb2axi_transport"
+        "vip_dependency"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:ahb_register_slice:0.1.0",
+      "vlnv": "aixsilicon:bus:ahb_isolation_bridge:0.1.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/ahb/ahb_register_slice/aixsilicon_ip_ahb_register_slice.core",
-      "doc_entry": "ips/ahb/ahb_register_slice/README.md",
-      "description": "AHB-Lite/AHB5 nonposted phase-coordinated register slice",
-      "depends": [],
+      "core_path": "ips/ahb/ahb_isolation_bridge/ahb_isolation_bridge.core",
+      "doc_entry": "ips/ahb/ahb_isolation_bridge/README.md",
+      "description": "Single-beat AHB-Lite planned shutdown isolation bridge (ARM Q-Channel)",
+      "depends": [
+        "aixsilicon:vip:ahb:1.0.0"
+      ],
       "targets": [
         "default",
-        "elab",
-        "lint",
-        "param_elab",
-        "param_lint",
-        "param_sim",
         "synth",
-        "ut",
         "uvm"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:apb_cdc_bridge:1.0.0",
+      "vlnv": "aixsilicon:bus:apb_cdc_bridge:2.0.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
       "core_path": "ips/cdc/apb_cdc_bridge/apb_cdc_bridge.core",
-      "doc_entry": "README.md",
-      "description": "apb_cdc_bridge APB-to-APB Clock Domain Crossing Bridge (APB3/APB4, HANDSHAKE/ASYNC_FIFO, dual-clock)",
-      "depends": [],
-      "targets": [
-        "elab",
-        "formal",
-        "lint",
-        "sim",
-        "smoke",
-        "synth"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:apb_demux:1.0.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/apb/apb_demux/aixsilicon_ip_apb_demux.core",
-      "doc_entry": "README.md",
-      "description": "apb_demux APB Demux (1-to-N APB Router, APB3/APB4, parameterized)",
-      "depends": [],
-      "targets": [
-        "elab",
-        "formal",
-        "lint",
-        "sim",
-        "smoke",
-        "synth"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:apb_error_slave:0.1.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/apb/apb_error_slave/aixsilicon_ip_apb_error_slave.core",
-      "doc_entry": "ips/apb/apb_error_slave/README.md",
-      "description": "APB4 zero-wait default error target",
+      "doc_entry": "ips/cdc/apb_cdc_bridge/README.md",
+      "description": "Single-outstanding dual-clock APB3/APB4 bridge with independent reset recovery",
       "depends": [
-        "aixsilicon:cbb:parity_gen_check:0.1.0",
-        "aixsilicon:vip:apb:1.0.0"
-      ],
-      "targets": [
-        "default",
-        "elab",
-        "elab_apb_access_guard",
-        "elab_apb_error_diagnostics",
-        "elab_apb_error_slave_apb5",
-        "elab_apb_error_slave_full",
-        "formal",
-        "lint",
-        "lint_apb_access_guard",
-        "lint_apb_error_diagnostics",
-        "lint_apb_error_slave_apb5",
-        "lint_apb_error_slave_full",
-        "lint_vcs_apb_access_guard",
-        "lint_vcs_apb_error_slave_full",
-        "param",
-        "synth_base",
-        "synth_full",
-        "synth_guard",
-        "ut",
-        "ut_apb_access_guard",
-        "ut_apb_error_diagnostics",
-        "ut_apb_error_slave_apb5",
-        "ut_apb_error_slave_csr",
-        "ut_apb_error_slave_full",
-        "ut_route",
-        "uvm",
-        "uvm_cov"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:apb_register_slice:0.1.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/apb/apb_register_slice/aixsilicon_ip_apb_register_slice.core",
-      "doc_entry": "ips/apb/apb_register_slice/README.md",
-      "description": "APB3/APB4 single-outstanding nonposted register slice",
-      "depends": [],
-      "targets": [
-        "default",
-        "elab",
-        "lint",
-        "param_elab",
-        "param_lint",
-        "param_sim",
-        "param_synth",
-        "synth",
-        "ut",
-        "uvm"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:apb_secure_demux:1.0.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/apb/apb_secure_demux/aixsilicon_ip_apb_secure_demux.core",
-      "doc_entry": "ips/apb/apb_secure_demux/README.md",
-      "description": "APB secure demux RTL candidate with native SystemRDL CSR and module UT targets; signoff pending",
-      "depends": [
-        "aixsilicon:cbb:parity_gen_check:0.1.0",
-        "aixsilicon:vip:apb:1.0.0"
-      ],
-      "targets": [
-        "default",
-        "elab",
-        "lint",
-        "synth",
-        "ut_access",
-        "ut_bridge",
-        "ut_csr",
-        "ut_decode",
-        "ut_dfx",
-        "ut_events",
-        "ut_irq",
-        "ut_native",
-        "ut_policy",
-        "ut_top",
-        "uvm"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:axi2ahb_bridge:1.0.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/bridge/axi2ahb_bridge/aixsilicon_ip_axi2ahb_bridge.core",
-      "doc_entry": "README.md",
-      "description": "AXI4 to AHB-Lite bridge; Core generated from current canonical parameters and sources",
-      "depends": [],
-      "targets": [
-        "default",
-        "elab",
-        "lint",
-        "lite_elab",
-        "lite_lint",
-        "lite_synth",
-        "sim",
-        "synth",
-        "ut_axi2ahb_ahb_engine",
-        "ut_axi2ahb_async_fifo",
-        "ut_axi2ahb_async_flow",
-        "ut_axi2ahb_axi_frontend",
-        "ut_axi2ahb_beat_policy",
-        "ut_axi2ahb_bridge_csr",
-        "ut_axi2ahb_bridge_top",
-        "ut_axi2ahb_burst_planner",
-        "ut_axi2ahb_byte_planner",
-        "ut_axi2ahb_cmd_cpl_link",
-        "ut_axi2ahb_diag_regs",
-        "ut_axi2ahb_lite_top",
-        "ut_axi2ahb_outstanding",
-        "ut_axi2ahb_queue_flow",
-        "ut_axi2ahb_region_policy",
-        "ut_axi2ahb_reset_domains",
-        "ut_axi2ahb_reset_sync",
-        "ut_axi2ahb_response_assembler",
-        "ut_axi2ahb_rw_scheduler",
-        "ut_axi2ahb_skid",
-        "ut_axi2ahb_sync_fifo",
-        "ut_axi2ahb_wait_skid",
-        "ut_axi2ahb_window_flow"
-      ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
-    },
-    {
-      "vlnv": "aixsilicon:ip:axi2apb_bridge:0.1.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/bridge/axi2apb_bridge/aixsilicon_ip_axi2apb_bridge.core",
-      "doc_entry": "ips/bridge/axi2apb_bridge/README.md",
-      "description": "AXI4/AXI4-Lite slave to APB3/APB4 master bridge (X2P), parameterized",
-      "depends": [
-        "aixsilicon:cbb:async_fifo:0.1.0",
         "aixsilicon:cbb:reset_synchronizer:0.1.0",
-        "aixsilicon:cbb:round_robin_arbiter:0.1.0",
         "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
-        "aixsilicon:cbb:sync_fifo:0.1.0"
+        "aixsilicon:vip:apb:2.0.0"
       ],
       "targets": [
         "default",
-        "elab",
-        "integration",
-        "lint",
-        "param_lint",
-        "params",
-        "sim",
         "synth",
-        "ut_apb_engine",
-        "ut_axi_frontend",
-        "ut_cdc",
-        "ut_integration",
-        "ut_req_mgr",
-        "ut_rsp_mgr",
-        "ut_scheduler",
-        "ut_top",
-        "ut_transfer_engine"
+        "ut",
+        "uvm"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:axi_crossbar:1.0.0",
+      "vlnv": "aixsilicon:bus:apb_demux:2.0.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/axi/axi_crossbar/aixsilicon_ip_axi_crossbar.core",
+      "core_path": "ips/apb/apb_demux/apb_demux.core",
+      "doc_entry": "ips/apb/apb_demux/README.md",
+      "description": "Single-clock APB3/APB4 static-window demultiplexer; integration windows required",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "ut",
+        "uvm"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_error_slave:1.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_error_slave/apb_error_slave.core",
+      "doc_entry": "ips/apb/apb_error_slave/README.md",
+      "description": "Zero-wait APB error endpoint with optional secure diagnostics",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "verification"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_isolation_bridge:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_isolation_bridge/apb_isolation_bridge.core",
+      "doc_entry": "ips/apb/apb_isolation_bridge/README.md",
+      "description": "APB drain and isolate bridge",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "sim",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_mux:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_mux/apb_mux.core",
+      "doc_entry": "ips/apb/apb_mux/README.md",
+      "description": "Registered per-requester APB round-robin mux",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "apb3",
+        "default",
+        "synth",
+        "verification"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_register_slice:1.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_register_slice/apb_register_slice.core",
+      "doc_entry": "ips/apb/apb_register_slice/README.md",
+      "description": "Single-clock APB3/APB4 register slice",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "ut",
+        "uvm"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_secure_demux:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_secure_demux/apb_secure_demux.core",
+      "doc_entry": "ips/apb/apb_secure_demux/README.md",
+      "description": "Commercial Route-A 1-to-N APB3/APB4 Secure Peripheral Demultiplexer (ABI v2.0, 9-node architecture, optional dedicated management port and peripheral timeout guard)",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "lint",
+        "sim_ut",
+        "sim_uvm",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:apb_timeout_guard:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/apb/apb_timeout_guard/apb_timeout_guard.core",
+      "doc_entry": "ips/apb/apb_timeout_guard/README.md",
+      "description": "APB finite wait guard with persistent target responsibility",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "sim",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi2ahb_bridge:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/bridge/axi2ahb_bridge/axi2ahb_bridge.core",
+      "doc_entry": "ips/bridge/axi2ahb_bridge/README.md",
+      "description": "AXI4 and AXI4-Lite to AHB-Lite exact byte bridge, rebuilt candidate",
+      "depends": [
+        "aixsilicon:cbb:reset_synchronizer:0.1.0",
+        "aixsilicon:cbb:single_bit_synchronizer:0.1.0"
+      ],
+      "targets": [
+        "default",
+        "lint",
+        "lite",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi2apb_bridge:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/bridge/axi2apb_bridge/axi2apb_bridge.core",
+      "doc_entry": "ips/bridge/axi2apb_bridge/README.md",
+      "description": "AXI4/Lite to APB3/4 bridge rebuild; candidate qualification in docs/verifreport",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "verification_dependencies"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_access_filter:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_access_filter/axi_access_filter.core",
+      "doc_entry": "ips/axi/axi_access_filter/README.md",
+      "description": "Static AXI4 or AXI4-Lite access filter; candidate qualification is recorded in docs/verifreport.",
+      "depends": [],
+      "targets": [
+        "default",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_crossbar:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_crossbar/axi_crossbar.core",
       "doc_entry": "ips/axi/axi_crossbar/README.md",
-      "description": "AXI4 crossbar candidate; implementation targets added as their sources become available",
+      "description": "Single-clock AXI4 crossbar rebuild candidate, new implementation, specified management ABI 1",
       "depends": [
-        "aixsilicon:cbb:round_robin_arbiter:0.1.0",
-        "aixsilicon:cbb:sync_fifo:0.1.0"
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
       ],
       "targets": [
         "default",
-        "elab",
-        "formal_read_d1",
-        "formal_read_d2",
-        "formal_read_d2_alias",
-        "formal_write_d1",
-        "lint",
-        "sim",
-        "sim_all_adv",
-        "sim_all_adv_cov",
-        "sim_balanced",
-        "sim_balanced_cov",
-        "sim_balanced_mapped",
-        "sim_balanced_mapped_cov",
-        "sim_compact",
-        "sim_compact_cov",
-        "sim_compact_mapped",
-        "sim_compact_mapped_cov",
-        "sim_depth_one",
-        "sim_depth_one_cov",
-        "sim_depth_two",
-        "sim_depth_two_cov",
-        "sim_four_to_one",
-        "sim_four_to_one_cov",
-        "sim_one",
-        "sim_one_cov",
-        "sim_one_to_four",
-        "sim_one_to_four_cov",
-        "sim_performance",
-        "sim_performance_cov",
-        "sim_performance_mapped",
-        "sim_performance_mapped_cov",
-        "sim_sparse",
-        "sim_sparse_cov",
-        "smoke",
+        "l1",
         "synth",
-        "ut_channel_buffer",
-        "ut_config",
-        "ut_core",
-        "ut_decode",
-        "ut_fifo",
-        "ut_monitor",
-        "ut_qos",
-        "ut_top",
-        "ut_views",
-        "uvm_cases_compile",
-        "uvm_compile"
+        "synth_characterization",
+        "uvm"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:axi_register_slice:0.1.0",
+      "vlnv": "aixsilicon:bus:axi_error_slave:0.1.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/axi/axi_register_slice/aixsilicon_ip_axi_register_slice.core",
+      "core_path": "ips/axi/axi_error_slave/axi_error_slave.core",
+      "doc_entry": "ips/axi/axi_error_slave/README.md",
+      "description": "AXI4 and AXI4-Lite ordered default error responder, candidate",
+      "depends": [],
+      "targets": [
+        "default",
+        "lite",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_isolation_bridge:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_isolation_bridge/axi_isolation_bridge.core",
+      "doc_entry": "ips/axi/axi_isolation_bridge/README.md",
+      "description": "Single-clock AXI4/AXI4-Lite drain isolation bridge; candidate qualification in docs/verifreport.",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "vip_dependency"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_mst_guard:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_mst_guard/axi_mst_guard.core",
+      "doc_entry": "ips/axi/axi_mst_guard/README.md",
+      "description": "AXI4 Master Disconnect Guard (XMD) with local-reset takeover, WSTRB=0 write-tail synthesis, orphan R/B absorption, Q-Channel LPI, watchdog, protocol checker and always-on APB4 CSR",
+      "depends": [],
+      "targets": [
+        "default",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_performance_monitor:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_performance_monitor/axi_performance_monitor.core",
+      "doc_entry": "ips/axi/axi_performance_monitor/README.md",
+      "description": "Passive AXI4 performance monitor; qualification is defined in docs/verifreport",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "lint",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_register_slice:0.2.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_register_slice/axi_register_slice.core",
       "doc_entry": "ips/axi/axi_register_slice/README.md",
-      "description": "AXI4 independent five-channel register slice",
-      "depends": [
-        "aixsilicon:vip:axi4:1.0.0"
-      ],
+      "description": "Same-clock non-coherent AXI4 five-channel configurable register slice",
+      "depends": [],
       "targets": [
-        "axi_register_slice",
-        "axi_register_slice_channel",
-        "axi_register_slice_integration",
-        "axi_register_slice_recovery",
-        "axi_register_slice_wide",
         "default",
-        "elab",
         "lint",
-        "param_elab",
-        "param_lint",
-        "param_sim",
-        "public_vip",
-        "synth",
-        "uvm"
+        "synth"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
-      "vlnv": "aixsilicon:ip:axi_width_converter:1.0.0",
+      "vlnv": "aixsilicon:bus:axi_timeout_monitor:0.1.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/bridge/axi_width_converter/aixsilicon_ip_axi_width_converter.core",
-      "doc_entry": "README.md",
-      "description": "AXI4 memory-mapped data width converter (upsize/downsize/equal, multi-ID)",
+      "core_path": "ips/axi/axi_timeout_monitor/axi_timeout_monitor.core",
+      "doc_entry": "ips/axi/axi_timeout_monitor/README.md",
+      "description": "Passive AXI4 and AXI4-Lite timeout observation with APB4 diagnostics; candidate qualification",
       "depends": [
-        "aixsilicon:vip:axi4:1.0.0"
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
       ],
       "targets": [
         "default",
-        "downsize",
-        "elab",
+        "lite",
+        "synth",
+        "verification_dependencies"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_to_axi_lite_bridge:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/bridge/axi_to_axi_lite_bridge/axi_to_axi_lite_bridge.core",
+      "doc_entry": "ips/bridge/axi_to_axi_lite_bridge/README.md",
+      "description": "AXI4 burst-splitting bridge to AXI4-Lite with static windows and first-error stop; qualification in docs/verifreport.",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "verification_dependencies"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_traffic_generator:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_traffic_generator/axi_traffic_generator.core",
+      "doc_entry": "ips/axi/axi_traffic_generator/README.md",
+      "description": "Programmable non-coherent AXI4 traffic master; candidate qualification in docs/verifreport.",
+      "depends": [
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "synth",
+        "verification_dependencies"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_width_converter:2.0.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/bridge/axi_width_converter/axi_width_converter.core",
+      "doc_entry": "ips/bridge/axi_width_converter/README.md",
+      "description": "AXI4 memory-mapped width conversion; rebuilt independent read/write multi-ID engines",
+      "depends": [
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
         "lint",
         "synth",
-        "uvm"
+        "vip"
       ],
-      "commit": "d40e60b69ea0c0bfb0ce323b2ac3fb91af68e810"
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axis_demux:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axis/axis_demux/axis_demux.core",
+      "doc_entry": "ips/axis/axis_demux/README.md",
+      "description": "Two-entry AXI4-Stream 1-to-N demultiplexer with packet or beat routing",
+      "depends": [],
+      "targets": [
+        "default",
+        "synthesis",
+        "ut_queue",
+        "ut_route",
+        "ut_top"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axis_mux:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axis/axis_mux/axis_mux.core",
+      "doc_entry": "ips/axis/axis_mux/README.md",
+      "description": "Two-entry AXI4-Stream beat or packet round-robin multiplexer (candidate)",
+      "depends": [
+        "aixsilicon:vip:axi4_stream:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "sim",
+        "synth"
+      ],
+      "commit": "19ceb1d5edadf5ae5620cbe6be56b41c1327cbc3"
     },
     {
       "vlnv": "aixsilicon:ip:pll_fast_write_ctrl:0.2.0",
@@ -3530,22 +3970,6 @@
         "uvmsim"
       ],
       "commit": "23868733cbc14073ad5658cc6cae90ea60cd51aa"
-    },
-    {
-      "vlnv": "aixsilicon:ip:apb_cdc_bridge:2.0.0",
-      "repo_id": "qianmo-bus",
-      "repo": "qianmo-bus",
-      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
-      "core_path": "ips/cdc/apb_cdc_bridge/apb_cdc_bridge.core",
-      "doc_entry": "ips/cdc/apb_cdc_bridge/README.md",
-      "description": "",
-      "depends": [
-        "aixsilicon:cbb:reset_synchronizer:0.1.0",
-        "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
-        "aixsilicon:vip:apb:2.0.0"
-      ],
-      "targets": [],
-      "commit": "ffa55b3b023538faf200a966000652013fc715fe"
     }
   ]
 }
