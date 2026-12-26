@@ -1,6 +1,6 @@
 {
   "schema_version": "aix.catalog-index/v1",
-  "generated_at": "2026-12-26T04:20:03Z",
+  "generated_at": "2026-12-26T04:39:01Z",
   "repositories": [
     {
       "id": "hwif",
@@ -162,7 +162,7 @@
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267",
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de",
       "branch": "main",
       "dirty": false,
       "cores_count": 27
@@ -3488,7 +3488,7 @@
         "default",
         "synthesis"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:ahb2axi_bridge:1.0.0",
@@ -3510,7 +3510,7 @@
         "lite",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:ahb_interconnect:0.1.0",
@@ -3528,7 +3528,7 @@
         "synth",
         "vip_dependency"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:ahb_isolation_bridge:0.1.0",
@@ -3546,7 +3546,7 @@
         "synth",
         "uvm"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_cdc_bridge:2.0.0",
@@ -3567,7 +3567,7 @@
         "ut",
         "uvm"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_demux:2.0.0",
@@ -3586,7 +3586,7 @@
         "ut",
         "uvm"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_error_slave:1.0.0",
@@ -3604,7 +3604,7 @@
         "synth",
         "verification"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_isolation_bridge:0.1.0",
@@ -3622,7 +3622,7 @@
         "sim",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_mux:0.1.0",
@@ -3641,7 +3641,7 @@
         "synth",
         "verification"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_register_slice:1.0.0",
@@ -3660,7 +3660,7 @@
         "ut",
         "uvm"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_secure_demux:2.0.0",
@@ -3680,7 +3680,7 @@
         "sim_uvm",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:apb_timeout_guard:0.1.0",
@@ -3698,7 +3698,7 @@
         "sim",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi2ahb_bridge:2.0.0",
@@ -3718,7 +3718,7 @@
         "lite",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi2apb_bridge:2.0.0",
@@ -3737,7 +3737,7 @@
         "synth",
         "verification_dependencies"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_access_filter:0.1.0",
@@ -3752,7 +3752,7 @@
         "default",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_crossbar:2.0.0",
@@ -3773,7 +3773,7 @@
         "synth_characterization",
         "uvm"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_error_slave:0.1.0",
@@ -3789,7 +3789,7 @@
         "lite",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_isolation_bridge:0.1.0",
@@ -3807,7 +3807,7 @@
         "synth",
         "vip_dependency"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_mst_guard:0.2.0",
@@ -3822,7 +3822,7 @@
         "default",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_performance_monitor:0.1.0",
@@ -3840,7 +3840,7 @@
         "lint",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_register_slice:0.2.0",
@@ -3856,7 +3856,7 @@
         "lint",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_timeout_monitor:0.1.0",
@@ -3876,7 +3876,7 @@
         "synth",
         "verification_dependencies"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_to_axi_lite_bridge:0.1.0",
@@ -3894,7 +3894,7 @@
         "synth",
         "verification_dependencies"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_traffic_generator:0.1.0",
@@ -3913,7 +3913,7 @@
         "synth",
         "verification_dependencies"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axi_width_converter:2.0.0",
@@ -3932,10 +3932,10 @@
         "synth",
         "vip"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
-      "vlnv": "aixsilicon:bus:axis_demux:0.1.0",
+      "vlnv": "aixsilicon:bus:axis_demux:0.2.0",
       "repo_id": "qianmo-bus",
       "repo": "qianmo-bus",
       "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
@@ -3950,7 +3950,7 @@
         "ut_route",
         "ut_top"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:bus:axis_mux:0.1.0",
@@ -3968,7 +3968,7 @@
         "sim",
         "synth"
       ],
-      "commit": "ad845a41fd932fb71e94edf94a51433af4615267"
+      "commit": "81a8600f24abe664d6a3668e6169e45c0c5b66de"
     },
     {
       "vlnv": "aixsilicon:ip:pll_fast_write_ctrl:0.2.0",
