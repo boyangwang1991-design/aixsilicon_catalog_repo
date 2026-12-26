@@ -1,6 +1,6 @@
 {
   "schema_version": "aix.catalog-index/v1",
-  "generated_at": "2026-12-26T12:19:32Z",
+  "generated_at": "2026-12-26T12:41:35Z",
   "repositories": [
     {
       "id": "hwif",
@@ -85,9 +85,9 @@
       "url": "https://github.com/boyangwang1991-design/xiezhi-pqc.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "7e2a3ec4fbfc354c0310037d2181a07c579a3498",
+      "commit": "102acce4d0ae16f1eb76c2c34f8ab02707de1b55",
       "branch": "main",
-      "dirty": true,
+      "dirty": false,
       "cores_count": 1
     },
     {
@@ -96,10 +96,10 @@
       "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "5a968cbac38d4b26af0d5f1db314e875a94bfc77",
+      "commit": "a9abd0149f74909401c8e5ec9f9f37a6a4417f4f",
       "branch": "main",
       "dirty": false,
-      "cores_count": 2
+      "cores_count": 3
     },
     {
       "id": "baize-rv32",
@@ -164,8 +164,8 @@
       "local_found": true,
       "commit": "bc570d0c82d635d1286ec549ea67c5ee608d6c7c",
       "branch": "main",
-      "dirty": false,
-      "cores_count": 27
+      "dirty": true,
+      "cores_count": 28
     },
     {
       "id": "jianmu-fabric",
@@ -195,7 +195,7 @@
       "url": "https://github.com/boyangwang1991-design/taotie-sram.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "5b4ddbb1aaba3a2c7ad7352eebc82f517257d9fc",
+      "commit": "d20cfe9f0b61a9d8e6efa890787ab3e419ce3f2a",
       "branch": "main",
       "dirty": false,
       "cores_count": 0
@@ -3305,7 +3305,7 @@
       "commit": "1db3d5e12f2be0e755434543ac8909f3c7cb37d5"
     },
     {
-      "vlnv": "aixsilicon:ip:xiezhi_pqc:2.0.0",
+      "vlnv": "aixsilicon:ip:xiezhi_pqc:2.1.0",
       "repo_id": "xiezhi-pqc",
       "repo": "xiezhi-pqc",
       "url": "https://github.com/boyangwang1991-design/xiezhi-pqc.git",
@@ -3323,7 +3323,32 @@
         "sim_uvm",
         "synth"
       ],
-      "commit": "7e2a3ec4fbfc354c0310037d2181a07c579a3498"
+      "commit": "102acce4d0ae16f1eb76c2c34f8ab02707de1b55"
+    },
+    {
+      "vlnv": "aixsilicon:irq:gic:0.2.0",
+      "repo_id": "baihu-irq",
+      "repo": "baihu-irq",
+      "url": "https://github.com/boyangwang1991-design/baihu-irq.git",
+      "core_path": "ips/gic/gic.core",
+      "doc_entry": "ips/gic/README.md",
+      "description": "ARM Generic Interrupt Controller (GICv3.0 / GICv4.1) — GICD Distributor, per-PE GICR Redistributor, LPI/vLPI Table Engine & Cache, async IRI Stream bridge, and optional Safety Overlay",
+      "depends": [
+        "aixsilicon:cbb:async_fifo:0.1.0",
+        "aixsilicon:cbb:parity_gen_check:0.1.0",
+        "aixsilicon:cbb:reset_synchronizer:0.1.0",
+        "aixsilicon:cbb:single_bit_synchronizer:0.1.0",
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "axi4",
+        "axil64",
+        "default",
+        "sim_uvm",
+        "sim_uvm_axi4",
+        "synth"
+      ],
+      "commit": "a9abd0149f74909401c8e5ec9f9f37a6a4417f4f"
     },
     {
       "vlnv": "aixsilicon:irq:interrupt_sic:0.2.0",
@@ -3347,7 +3372,7 @@
         "sim_uvm_axil",
         "synth"
       ],
-      "commit": "5a968cbac38d4b26af0d5f1db314e875a94bfc77"
+      "commit": "a9abd0149f74909401c8e5ec9f9f37a6a4417f4f"
     },
     {
       "vlnv": "aixsilicon:irq:wakeup_event_controller:0.2.0",
@@ -3371,7 +3396,7 @@
         "sim_uvm_axil",
         "synth"
       ],
-      "commit": "5a968cbac38d4b26af0d5f1db314e875a94bfc77"
+      "commit": "a9abd0149f74909401c8e5ec9f9f37a6a4417f4f"
     },
     {
       "vlnv": "baize:memory:tcm_adapter:0.1.0",
@@ -3879,6 +3904,27 @@
         "default",
         "lint",
         "synth"
+      ],
+      "commit": "bc570d0c82d635d1286ec549ea67c5ee608d6c7c"
+    },
+    {
+      "vlnv": "aixsilicon:bus:axi_slv_guard:0.1.0",
+      "repo_id": "qianmo-bus",
+      "repo": "qianmo-bus",
+      "url": "https://github.com/boyangwang1991-design/qianmo-bus.git",
+      "core_path": "ips/axi/axi_slv_guard/axi_slv_guard.core",
+      "doc_entry": "ips/axi/axi_slv_guard/README.md",
+      "description": "Always-on AXI4 target disconnect and surrogate response guard",
+      "depends": [
+        "aixsilicon:cbb:reset_synchronizer:0.1.0",
+        "aixsilicon:vip:apb:2.0.0",
+        "aixsilicon:vip:axi4:2.0.0"
+      ],
+      "targets": [
+        "default",
+        "lint",
+        "synth",
+        "verification_dependencies"
       ],
       "commit": "bc570d0c82d635d1286ec549ea67c5ee608d6c7c"
     },
