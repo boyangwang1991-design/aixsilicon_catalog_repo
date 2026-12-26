@@ -129,7 +129,7 @@
       "url": "https://github.com/boyangwang1991-design/sumi-compress.git",
       "visibility": "public",
       "local_found": true,
-      "commit": "c8d3e30f31155d124edc390beb90c09a6de16ff4",
+      "commit": "e8a6abb40812b3292344bea6f9318b87cefac18f",
       "branch": "main",
       "dirty": false,
       "cores_count": 1
@@ -3477,7 +3477,7 @@
         "default",
         "synth_top"
       ],
-      "commit": "c8d3e30f31155d124edc390beb90c09a6de16ff4"
+      "commit": "e8a6abb40812b3292344bea6f9318b87cefac18f"
     },
     {
       "vlnv": "aixsilicon:ip:can_cmi_fabric:0.1.0",
