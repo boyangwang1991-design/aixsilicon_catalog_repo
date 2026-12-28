@@ -57,11 +57,23 @@ python scripts/resolve_vlnv.py \
 - 本地不存在的仓会以 `sync-type = git` 写入（交给 FuseSoC 自动从 GitHub 拉取）；
 - `deps.lock.yaml` 记录上游仓精确 `commit SHA` 与 `dirty` 状态，便于验证证据复现。
 
-### 3. 刷新本地 VLNV 索引
+### 3. 分开生成公共索引与本地索引
+
+提交前先按 GitHub 的实际可见性核对 `repos.yaml`。公共 `index.json` 只索引登记为公开的仓库。
 
 ```bash
 python scripts/build_index.py --repos-root .. --output index.json
 ```
+
+需要检索已授权的私有仓库时，把完整索引写入 Git 已忽略的 `build/`，仅在本机使用。使用 `--include-private` 时务必同时指定该输出路径。
+
+```bash
+mkdir -p build
+python scripts/build_index.py --repos-root .. --include-private --output build/index.local.json
+python scripts/query_catalog.py list --index-json build/index.local.json
+```
+
+若只需解析单个 VLNV，`resolve_vlnv.py` 在公共索引未命中时也会查找已登记的本地仓库。
 
 ### 4. 纯开源用户直接使用 FuseSoC（无需任何 Skill）
 
