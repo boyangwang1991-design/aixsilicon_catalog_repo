@@ -71,7 +71,7 @@ repositories:
     doc_entry: README.md
 
   - id: xuanwu-crypto
-    prefixes: ["aixsilicon:crypto:", "aixsilicon:xuanwu:"]
+    prefixes: ["aixsilicon:crypto:"]
     repo: xuanwu-crypto
     url: https://github.com/boyangwang1991-design/xuanwu-crypto.git
     ssh_url: git@github.com:boyangwang1991-design/xuanwu-crypto.git
@@ -82,7 +82,7 @@ repositories:
     registry_entry: registry.yaml
 
   - id: xiezhi-pqc
-    prefixes: ["aixsilicon:pqc:", "aixsilicon:xiezhi:"]
+    prefixes: ["aixsilicon:pqc:"]
     repo: xiezhi-pqc
     url: https://github.com/boyangwang1991-design/xiezhi-pqc.git
     ssh_url: git@github.com:boyangwang1991-design/xiezhi-pqc.git
@@ -92,7 +92,7 @@ repositories:
     doc_entry: README.md
 
   - id: baihu-irq
-    prefixes: ["aixsilicon:irq:", "aixsilicon:baihu:"]
+    prefixes: ["aixsilicon:irq:"]
     repo: baihu-irq
     url: https://github.com/boyangwang1991-design/baihu-irq.git
     ssh_url: git@github.com:boyangwang1991-design/baihu-irq.git
@@ -103,7 +103,7 @@ repositories:
     registry_entry: registry.yaml
 
   - id: baize-rv32
-    prefixes: ["baize:", "aixsilicon:rv32:", "aixsilicon:baize:"]
+    prefixes: ["baize:", "aixsilicon:rv32:"]
     repo: baize-rv32
     url: https://github.com/boyangwang1991-design/baize-rv32.git
     ssh_url: git@github.com:boyangwang1991-design/baize-rv32.git
@@ -113,7 +113,7 @@ repositories:
     doc_entry: README.md
 
   - id: tengshe-hac
-    prefixes: ["aixsilicon:hac:", "aixsilicon:tengshe:"]
+    prefixes: ["aixsilicon:hac:"]
     repo: tengshe-hac
     url: https://github.com/boyangwang1991-design/tengshe-hac.git
     ssh_url: git@github.com:boyangwang1991-design/tengshe-hac.git
@@ -123,7 +123,7 @@ repositories:
     doc_entry: README.md
 
   - id: sumi-compress
-    prefixes: ["aixsilicon:compress:", "aixsilicon:sumi:"]
+    prefixes: ["aixsilicon:compress:"]
     repo: sumi-compress
     url: https://github.com/boyangwang1991-design/sumi-compress.git
     ssh_url: git@github.com:boyangwang1991-design/sumi-compress.git
@@ -133,7 +133,7 @@ repositories:
     doc_entry: README.md
 
   - id: wenwang-edgenpu
-    prefixes: ["aixsilicon:npu:", "aixsilicon:wenwang:"]
+    prefixes: ["aixsilicon:npu:"]
     repo: wenwang-edgenpu
     url: https://github.com/boyangwang1991-design/wenwang-edgenpu.git
     ssh_url: git@github.com:boyangwang1991-design/wenwang-edgenpu.git
@@ -143,7 +143,7 @@ repositories:
     doc_entry: README.md
 
   - id: pulao-can
-    prefixes: ["aixsilicon:can:", "aixsilicon:pulao:"]
+    prefixes: ["aixsilicon:can:"]
     repo: pulao-can
     url: https://github.com/boyangwang1991-design/pulao-can.git
     ssh_url: git@github.com:boyangwang1991-design/pulao-can.git
@@ -153,7 +153,7 @@ repositories:
     doc_entry: README.md
 
   - id: qianmo-bus
-    prefixes: ["aixsilicon:bus:", "aixsilicon:qianmo:"]
+    prefixes: ["aixsilicon:bus:"]
     repo: qianmo-bus
     url: https://github.com/boyangwang1991-design/qianmo-bus.git
     ssh_url: git@github.com:boyangwang1991-design/qianmo-bus.git
@@ -164,7 +164,7 @@ repositories:
     registry_entry: registry.yaml
 
   - id: jianmu-fabric
-    prefixes: ["aixsilicon:fabric:", "aixsilicon:jianmu:"]
+    prefixes: ["aixsilicon:fabric:"]
     repo: jianmu-fabric
     url: https://github.com/boyangwang1991-design/jianmu-fabric.git
     ssh_url: git@github.com:boyangwang1991-design/jianmu-fabric.git
@@ -174,7 +174,7 @@ repositories:
     doc_entry: README.md
 
   - id: shifang-noc
-    prefixes: ["aixsilicon:noc:", "aixsilicon:shifang:"]
+    prefixes: ["aixsilicon:noc:"]
     repo: shifang-noc
     url: https://github.com/boyangwang1991-design/shifang-noc.git
     ssh_url: git@github.com:boyangwang1991-design/shifang-noc.git
@@ -184,7 +184,7 @@ repositories:
     doc_entry: README.md
 
   - id: taotie-sram
-    prefixes: ["aixsilicon:sram:", "aixsilicon:taotie:"]
+    prefixes: ["aixsilicon:sram:"]
     repo: taotie-sram
     url: https://github.com/boyangwang1991-design/taotie-sram.git
     ssh_url: git@github.com:boyangwang1991-design/taotie-sram.git
@@ -194,7 +194,7 @@ repositories:
     doc_entry: README.md
 
   - id: zhulong-crg
-    prefixes: ["aixsilicon:crg:", "aixsilicon:zhulong:"]
+    prefixes: ["aixsilicon:crg:"]
     repo: zhulong-crg
     url: https://github.com/boyangwang1991-design/zhulong-crg.git
     ssh_url: git@github.com:boyangwang1991-design/zhulong-crg.git
@@ -204,7 +204,7 @@ repositories:
     doc_entry: README.md
 
   - id: zhuque-power
-    prefixes: ["aixsilicon:power:", "aixsilicon:zhuque:"]
+    prefixes: ["aixsilicon:power:"]
     repo: zhuque-power
     url: https://github.com/boyangwang1991-design/zhuque-power.git
     ssh_url: git@github.com:boyangwang1991-design/zhuque-power.git
@@ -214,7 +214,7 @@ repositories:
     doc_entry: README.md
 
   - id: qinglong-epad
-    prefixes: ["aixsilicon:epad:", "aixsilicon:qinglong:"]
+    prefixes: ["aixsilicon:epad:"]
     repo: qinglong-epad
     url: https://github.com/boyangwang1991-design/qinglong-epad.git
     ssh_url: git@github.com:boyangwang1991-design/qinglong-epad.git
@@ -224,7 +224,7 @@ repositories:
     doc_entry: README.md
 
   - id: tianshu-tsn
-    prefixes: ["aixsilicon:tsn:", "aixsilicon:tianshu:"]
+    prefixes: ["aixsilicon:tsn:"]
     repo: tianshu-tsn
     url: https://github.com/boyangwang1991-design/tianshu-tsn.git
     ssh_url: git@github.com:boyangwang1991-design/tianshu-tsn.git
@@ -234,7 +234,7 @@ repositories:
     doc_entry: README.md
 
   - id: qingniao-plc
-    prefixes: ["aixsilicon:plc:", "aixsilicon:qingniao:"]
+    prefixes: ["aixsilicon:plc:"]
     repo: qingniao-plc
     url: https://github.com/boyangwang1991-design/qingniao-plc.git
     ssh_url: git@github.com:boyangwang1991-design/qingniao-plc.git
@@ -244,7 +244,7 @@ repositories:
     doc_entry: README.md
 
   - id: kuiniu-afci
-    prefixes: ["aixsilicon:afci:", "aixsilicon:kuiniu:"]
+    prefixes: ["aixsilicon:afci:"]
     repo: kuiniu-afci
     url: https://github.com/boyangwang1991-design/kuiniu-afci.git
     ssh_url: git@github.com:boyangwang1991-design/kuiniu-afci.git
@@ -254,7 +254,7 @@ repositories:
     doc_entry: README.md
 
   - id: lizhu-gsplat
-    prefixes: ["aixsilicon:gsplat:", "aixsilicon:lizhu:"]
+    prefixes: ["aixsilicon:gsplat:"]
     repo: lizhu-gsplat
     url: https://github.com/boyangwang1991-design/lizhu-gsplat.git
     ssh_url: git@github.com:boyangwang1991-design/lizhu-gsplat.git
@@ -264,7 +264,7 @@ repositories:
     doc_entry: README.md
 
   - id: xuanniao-wlan
-    prefixes: ["aixsilicon:wlan:", "aixsilicon:xuanniao:"]
+    prefixes: ["aixsilicon:wlan:"]
     repo: xuanniao-wlan
     url: https://github.com/boyangwang1991-design/xuanniao-wlan.git
     ssh_url: git@github.com:boyangwang1991-design/xuanniao-wlan.git
@@ -272,6 +272,39 @@ repositories:
     visibility: private
     role: Xuanniao WLAN Protocol & Baseband Suite
     doc_entry: README.md
+
+  - id: baichuan-periph
+    prefixes: ["aixsilicon:periph:"]
+    repo: baichuan-periph
+    url: https://github.com/boyangwang1991-design/baichuan-periph.git
+    ssh_url: git@github.com:boyangwang1991-design/baichuan-periph.git
+    default_branch: main
+    visibility: private
+    role: Reusable SoC General Peripherals, Timers, Real-Time Control, Serial Storage, Inter-Core IPC, Audio & Low-Speed Automotive/Sensor IP Suite
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: diting-debug
+    prefixes: ["aixsilicon:debug:"]
+    repo: diting-debug
+    url: https://github.com/boyangwang1991-design/diting-debug.git
+    ssh_url: git@github.com:boyangwang1991-design/diting-debug.git
+    default_branch: main
+    visibility: private
+    role: Reusable SoC Debug, Trace, Cross-Trigger and System Telemetry IP Suite (RISC-V Debug/Trace & ARM CoreSight ATB)
+    doc_entry: README.md
+    registry_entry: registry.yaml
+
+  - id: feilian-dma
+    prefixes: ["aixsilicon:dma:"]
+    repo: feilian-dma
+    url: https://github.com/boyangwang1991-design/feilian-dma.git
+    ssh_url: git@github.com:boyangwang1991-design/feilian-dma.git
+    default_branch: main
+    visibility: private
+    role: Reusable On-Chip DMA, Data Mover, Stream/Packet & AI Tensor Transfer IP Suite
+    doc_entry: README.md
+    registry_entry: registry.yaml
 
   - id: esl
     prefixes: ["aixsilicon:esl:"]
